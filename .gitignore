@@ -19,3 +19,7 @@ desktop.ini
 
 # Optional: very large local-only folders
 # 99 ARCHIVE/Heavy files/
+
+# Local AI/plugin caches
+.smart-env/
+.copilot-index/
