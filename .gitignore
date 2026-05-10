@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian volatile workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache/temp
+.obsidian/cache/
+
+# Trash
+.trash/
+.Trash/
+
+# Logs
+*.log
+
+# Optional: very large local-only folders
+# 99 ARCHIVE/Heavy files/
