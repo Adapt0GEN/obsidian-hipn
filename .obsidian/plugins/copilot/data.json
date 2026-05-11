@@ -314,15 +314,13 @@
       "apiKey": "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",
       "isEmbeddingModel": false,
       "capabilities": [
-        "reasoning",
-        "vision"
+        "reasoning"
       ],
       "stream": true,
-      "displayName": "5.5",
+      "displayName": "GPT-5.5 Thinking",
       "openAIOrgId": "",
       "maxTokens": 128000,
-      "reasoningEffort": "high",
-      "verbosity": "high"
+      "temperature": 0.3
     }
   ],
   "activeEmbeddingModels": [
