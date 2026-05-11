@@ -277,11 +277,11 @@ copilot/memory
 10 STRUCTURES/Layers/Layer 1 — Physical/Усталость.md
 10 STRUCTURES/Layers/Layer 2 — Emotional/!README.md
 10 STRUCTURES/Layers/Layer 2 — Emotional/Коллективное эмоциональное поле.md
-10 STRUCTURES/Layers/Layer 2 — Emotional/Праctices/Восстановление границ.md
-10 STRUCTURES/Layers/Layer 2 — Emotional/Праctices/Восстановление через тишину.md
-10 STRUCTURES/Layers/Layer 2 — Emotional/Праctices/Эмоциональная стабилизация.md
-10 STRUCTURES/Layers/Layer 2 — Emotional/Праctices/Эмоциональное наблюдение.md
-10 STRUCTURES/Layers/Layer 2 — Emotional/Праctices/Эмоциональное отсоединение.md
+10 STRUCTURES/Layers/Layer 2 — Emotional/Practices/Восстановление границ.md
+10 STRUCTURES/Layers/Layer 2 — Emotional/Practices/Восстановление через тишину.md
+10 STRUCTURES/Layers/Layer 2 — Emotional/Practices/Эмоциональная стабилизация.md
+10 STRUCTURES/Layers/Layer 2 — Emotional/Practices/Эмоциональное наблюдение.md
+10 STRUCTURES/Layers/Layer 2 — Emotional/Practices/Эмоциональное отсоединение.md
 10 STRUCTURES/Layers/Layer 2 — Emotional/Эмоциональная зависимость.md
 10 STRUCTURES/Layers/Layer 2 — Emotional/Эмоциональная маршрутизация.md
 10 STRUCTURES/Layers/Layer 2 — Emotional/Эмоциональная память.md
