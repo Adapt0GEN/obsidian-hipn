@@ -321,7 +321,10 @@
       ],
       "stream": true,
       "displayName": "5.5",
-      "openAIOrgId": ""
+      "openAIOrgId": "",
+      "maxTokens": 128000,
+      "reasoningEffort": "high",
+      "verbosity": "high"
     }
   ],
   "activeEmbeddingModels": [
