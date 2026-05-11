@@ -42,7 +42,7 @@
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
   "indexVaultToVectorStore": "ON MODE SWITCH",
-  "qaExclusions": "copilot,99%20RAW%20SOURCES",
+  "qaExclusions": "copilot,99%20RAW%20SOURCES,copilot%2Fcopilot-conversations,copilot%2Fcopilot-custom-prompts,copilot%2Fmemory",
   "qaInclusions": "",
   "chatNoteContextPath": "",
   "chatNoteContextTags": [],
