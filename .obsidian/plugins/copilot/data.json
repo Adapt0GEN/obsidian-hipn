@@ -46,10 +46,10 @@
   "qaInclusions": "",
   "chatNoteContextPath": "",
   "chatNoteContextTags": [],
-  "enableIndexSync": true,
+  "enableIndexSync": false,
   "debug": false,
   "enableEncryption": false,
-  "maxSourceChunks": 10,
+  "maxSourceChunks": 21,
   "enableInlineCitations": true,
   "groqApiKey": "",
   "activeModels": [
@@ -369,7 +369,9 @@
       "enabled": true,
       "isBuiltIn": true,
       "isEmbeddingModel": true,
-      "core": true
+      "core": true,
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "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"
     },
     {
       "name": "gemini-embedding-001",
@@ -443,7 +445,7 @@
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
-  "enableSemanticSearchV3": false,
+  "enableSemanticSearchV3": true,
   "enableSelfHostMode": false,
   "enableMiyo": false,
   "miyoSearchAll": false,
