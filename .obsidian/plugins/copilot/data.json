@@ -220,7 +220,7 @@
       ],
       "apiKey": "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",
       "baseUrl": "https://api.openai.com/v1",
-      "maxTokens": 32500
+      "maxTokens": 29600
     },
     {
       "name": "gpt-4.1-mini",

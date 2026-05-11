@@ -3,7 +3,7 @@ copilot-command-context-menu-enabled: true
 copilot-command-slash-enabled: true
 copilot-command-context-menu-order: 1160
 copilot-command-model-key: gpt-4.1|openai
-copilot-command-last-used: 1778502983238
+copilot-command-last-used: 1778506025464
 ---
 # Роль
 
