@@ -48,7 +48,6 @@
   "chatNoteContextTags": [],
   "enableIndexSync": false,
   "debug": false,
-  "enableEncryption": false,
   "maxSourceChunks": 21,
   "enableInlineCitations": true,
   "groqApiKey": "",
@@ -452,7 +451,7 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "3.3.0",
+  "lastDismissedVersion": "3.3.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -496,5 +495,6 @@
   "userSystemPromptsFolder": "copilot/system-prompts",
   "defaultSystemPromptTitle": "",
   "autoCompactThreshold": 128000,
-  "convertedDocOutputFolder": ""
+  "convertedDocOutputFolder": "",
+  "_keychainVaultId": "d6a8c2e7"
 }
