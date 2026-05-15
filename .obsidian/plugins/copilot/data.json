@@ -77,6 +77,34 @@
       ]
     },
     {
+      "name": "gpt-5.5",
+      "provider": "openai",
+      "enabled": true,
+      "isBuiltIn": true,
+      "core": true,
+      "capabilities": [
+        "reasoning"
+      ],
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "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",
+      "isEmbeddingModel": false,
+      "stream": true,
+      "displayName": "GPT-5.5 Thinking",
+      "openAIOrgId": "",
+      "maxTokens": 128000,
+      "temperature": 0.3
+    },
+    {
+      "name": "gpt-5.4-mini",
+      "provider": "openai",
+      "enabled": true,
+      "isBuiltIn": true,
+      "core": true,
+      "capabilities": [
+        "vision"
+      ]
+    },
+    {
       "name": "gpt-5.4",
       "provider": "openai",
       "enabled": false,
@@ -304,23 +332,6 @@
       "capabilities": [
         "reasoning"
       ]
-    },
-    {
-      "name": "gpt-5.5",
-      "provider": "openai",
-      "enabled": true,
-      "isBuiltIn": false,
-      "baseUrl": "https://api.openai.com/v1",
-      "apiKey": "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",
-      "isEmbeddingModel": false,
-      "capabilities": [
-        "reasoning"
-      ],
-      "stream": true,
-      "displayName": "GPT-5.5 Thinking",
-      "openAIOrgId": "",
-      "maxTokens": 128000,
-      "temperature": 0.3
     }
   ],
   "activeEmbeddingModels": [
@@ -437,10 +448,11 @@
   "promptSortStrategy": "timestamp",
   "chatHistorySortStrategy": "recent",
   "projectListSortStrategy": "recent",
+  "projectsFolder": "copilot/projects",
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": null,
+  "lastDismissedVersion": "3.3.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
