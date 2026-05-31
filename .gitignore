@@ -1,25 +1,36 @@
-# System files
+# Obsidian app/service files
+.obsidian/
+.trash/
+
+# Copilot / AI / indexes
+copilot/
+.copilot/
+*copilot*
+*Copilot*
+*index*
+*embeddings*
+*vector*
+*.db
+*.sqlite
+
+# System / technical folders
+90 SYSTEM/
+
+# OS files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Obsidian volatile workspace state
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-
-# Obsidian cache/temp
-.obsidian/cache/
-
-# Trash
-.trash/
-.Trash/
-
-# Logs
+# Temp / backup files
+*.tmp
+*.temp
+*.bak
+*.swp
 *.log
 
-# Optional: very large local-only folders
-# 99 ARCHIVE/Heavy files/
-
-# Local AI/plugin caches
-.smart-env/
-.copilot-index/
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
