@@ -1,3 +1,5 @@
+.smart-env/
+
 # Obsidian app/service files
 .obsidian/
 .trash/
