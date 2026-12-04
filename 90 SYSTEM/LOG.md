@@ -153,3 +153,9 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-04 | Stage A3: 29 chapters TOM 0-4 got Svyazannye ponyatiya blocks; INDEX got full chapter index; layer/reference orphans linked; orphans 125 -> 32 (TOM 5-8 stubs only)
 2026-12-04 | Stage A4: truth-status migration to new 4 labels (29 files, 26 manual fixes), AGENTS/RULES/CONTEXT updated; 90 SYSTEM removed from .gitignore
 2026-12-04 | Tome 1 writing started: chapters 1-3 (act 1) drafted and linked from plan
+2026-12-04 | Tome 1: chapters 4-7 (act 2) drafted
+2026-12-04 | Tome 1: chapters 8-11 (act 3) drafted
+2026-12-04 | Tome 1: chapter 12 (act 4) drafted - Tome 1 complete (12/12)
+2026-12-04 | Tome 2: plan created; chapters 1-7 (acts 1-2) drafted
+2026-12-05 | Tome 2: chapters 8-11 (act 3) drafted
+2026-12-05 | Tome 2: chapters 12-13 (act 4) drafted - Tome 2 complete (13/13)
