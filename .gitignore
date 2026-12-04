@@ -15,9 +15,6 @@ copilot/
 *.db
 *.sqlite
 
-# System / technical folders
-90 SYSTEM/
-
 # OS files
 .DS_Store
 Thumbs.db
