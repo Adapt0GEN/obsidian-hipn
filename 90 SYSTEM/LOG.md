@@ -168,3 +168,7 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-05 | Tome 1 editorial pass: 12 chapters reviewed, 9 fixes (dangling callbacks, chapter refs, broken links, E2 practice mismatch)
 2026-12-05 | Tome 2 editorial pass: 13 chapters reviewed, 4 fixes (experiment refs removed from ch3/5/9/13 practices), plan updated
 2026-12-05 | Tome 3 editorial pass: 14 chapters reviewed, all 7 experiments match Methodology, 2 fixes - editorial pass complete for all tomes
+2026-12-05 | Observations bank: 12 new cards (15 phenomena mapped) + OBSERVATIONS.md index
+2026-12-05 | Experiments layer: 7 working cards E1-E7 + diary form + results journal
+
+2026-12-05 | Knowledge deepening block 3, series 1: core-12 + 11 key terms received "V trilogii" and "Chem ne yavlyaetsya" sections; 87 new chapter links validated; emotional routing clarified for intra-node vs inter-node levels
