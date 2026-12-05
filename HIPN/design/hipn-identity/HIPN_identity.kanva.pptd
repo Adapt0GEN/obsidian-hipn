@@ -1,0 +1,38 @@
+{
+  "version": "v2",
+  "title": "HIPN — обложка и логотип: три направления",
+  "size": [
+    1600,
+    1000
+  ],
+  "customFonts": [
+    {
+      "family": "Manrope",
+      "src": "https://fonts.googleapis.com/css2?family=Manrope"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "src": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono"
+    },
+    {
+      "family": "Oranienbaum",
+      "src": "https://statics.kimi.ai/neo-design-static/p-font/Oranienbaum.ttf"
+    }
+  ],
+  "theme": {
+    "colors": {
+      "ink": "#151714",
+      "paper": "#F1EFE8",
+      "orange": "#FF5A36",
+      "red": "#EF3E32",
+      "green": "#173F35",
+      "ochre": "#C67C3B"
+    }
+  },
+  "pages": [
+    "pages/00-overview.page",
+    "pages/01-direction-1.page",
+    "pages/02-direction-2.page",
+    "pages/03-direction-3.page"
+  ]
+}

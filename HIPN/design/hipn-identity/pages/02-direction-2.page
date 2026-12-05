@@ -1,0 +1,1676 @@
+{
+  "pageType": "content",
+  "background": {
+    "type": "solid",
+    "color": "#F3F1EB"
+  },
+  "elements": [
+    {
+      "elementId": "eyebrow",
+      "elementType": "text",
+      "bounds": [
+        730,
+        66,
+        480,
+        22
+      ],
+      "content": {
+        "text": "НАПРАВЛЕНИЕ 02 / HIPN",
+        "fontSize": 13,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#EF3E32",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 1.3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "direction-title",
+      "elementType": "text",
+      "bounds": [
+        724,
+        106,
+        780,
+        70
+      ],
+      "content": {
+        "text": "Сигнал / шум",
+        "fontSize": 48,
+        "fontFamily": "Manrope",
+        "color": "#151714",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": -1,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "direction-subtitle",
+      "elementType": "text",
+      "bounds": [
+        730,
+        181,
+        690,
+        28
+      ],
+      "content": {
+        "text": "Редакционная графика с цифровым ритмом",
+        "fontSize": 16,
+        "fontFamily": "Manrope",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "head-rule",
+      "elementType": "shape",
+      "bounds": [
+        730,
+        229,
+        770,
+        1
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#646A62"
+      },
+      "opacity": 0.45
+    },
+    {
+      "elementId": "cover-bg",
+      "elementType": "shape",
+      "bounds": [
+        86.0,
+        105.0,
+        520.0,
+        780.0
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#F1EFE8"
+      },
+      "shadow": {
+        "blur": 20,
+        "color": "#00000035",
+        "offset": [
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "elementId": "cover-brand",
+      "elementType": "text",
+      "bounds": [
+        121.36,
+        136.2,
+        197.6,
+        43.68
+      ],
+      "content": {
+        "text": "HIPN",
+        "fontSize": 33.28,
+        "fontFamily": "Manrope",
+        "color": "#151714",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 2,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-wtf",
+      "elementType": "text",
+      "bounds": [
+        400.08,
+        148.68,
+        170.56,
+        13.52
+      ],
+      "content": {
+        "text": "WAKE TIME FOUNDATION",
+        "fontSize": 7.49,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#565952",
+        "bold": false,
+        "align": [
+          "right",
+          "top"
+        ],
+        "letterSpacing": 0.6,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-top-rule",
+      "elementType": "shape",
+      "bounds": [
+        121.36,
+        198.6,
+        449.28,
+        2.08
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "cover-tom",
+      "elementType": "text",
+      "bounds": [
+        121.36,
+        221.48,
+        187.2,
+        18.72
+      ],
+      "content": {
+        "text": "ТОМ 1",
+        "fontSize": 10.4,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#EF3E32",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 1.8,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-title",
+      "elementType": "text",
+      "bounds": [
+        115.12,
+        255.8,
+        462.8,
+        112.32
+      ],
+      "content": {
+        "text": "УЗЕЛ",
+        "fontSize": 94.64,
+        "fontFamily": "Manrope",
+        "color": "#151714",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": -3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-subtitle",
+      "elementType": "text",
+      "bounds": [
+        125.52,
+        381.64,
+        343.2,
+        43.68
+      ],
+      "content": {
+        "text": "Человек как узел\nв многослойной сети",
+        "fontSize": 13.52,
+        "fontFamily": "Manrope",
+        "color": "#3F443E",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.25,
+        "wrap": true
+      }
+    },
+    {
+      "elementId": "cover-code",
+      "elementType": "text",
+      "bounds": [
+        499.92,
+        385.8,
+        68.64,
+        14.56
+      ],
+      "content": {
+        "text": "SIG / 01",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#666B63",
+        "bold": false,
+        "align": [
+          "right",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-baseline",
+      "elementType": "line",
+      "bounds": [
+        115.12,
+        579.24,
+        461.76,
+        0.5
+      ],
+      "viewBox": [
+        461.76,
+        0.5
+      ],
+      "points": "0.0,0.0 461.76,0.0",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 1.04,
+        "color": "#A4A69F"
+      }
+    },
+    {
+      "elementId": "cover-tick-0",
+      "elementType": "line",
+      "bounds": [
+        117.2,
+        579.24,
+        0.5,
+        10.4
+      ],
+      "viewBox": [
+        0.5,
+        10.4
+      ],
+      "points": "0.0,0.0 0.0,10.4",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-1",
+      "elementType": "line",
+      "bounds": [
+        136.13,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-2",
+      "elementType": "line",
+      "bounds": [
+        155.06,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-3",
+      "elementType": "line",
+      "bounds": [
+        173.98,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-4",
+      "elementType": "line",
+      "bounds": [
+        192.91,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-5",
+      "elementType": "line",
+      "bounds": [
+        211.84,
+        579.24,
+        0.5,
+        10.4
+      ],
+      "viewBox": [
+        0.5,
+        10.4
+      ],
+      "points": "0.0,0.0 0.0,10.4",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-6",
+      "elementType": "line",
+      "bounds": [
+        230.77,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-7",
+      "elementType": "line",
+      "bounds": [
+        249.7,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-8",
+      "elementType": "line",
+      "bounds": [
+        268.62,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-9",
+      "elementType": "line",
+      "bounds": [
+        287.55,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-10",
+      "elementType": "line",
+      "bounds": [
+        306.48,
+        579.24,
+        0.5,
+        10.4
+      ],
+      "viewBox": [
+        0.5,
+        10.4
+      ],
+      "points": "0.0,0.0 0.0,10.4",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-11",
+      "elementType": "line",
+      "bounds": [
+        325.41,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-12",
+      "elementType": "line",
+      "bounds": [
+        344.34,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-13",
+      "elementType": "line",
+      "bounds": [
+        363.26,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-14",
+      "elementType": "line",
+      "bounds": [
+        382.19,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-15",
+      "elementType": "line",
+      "bounds": [
+        401.12,
+        579.24,
+        0.5,
+        10.4
+      ],
+      "viewBox": [
+        0.5,
+        10.4
+      ],
+      "points": "0.0,0.0 0.0,10.4",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-16",
+      "elementType": "line",
+      "bounds": [
+        420.05,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-17",
+      "elementType": "line",
+      "bounds": [
+        438.98,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-18",
+      "elementType": "line",
+      "bounds": [
+        457.9,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-19",
+      "elementType": "line",
+      "bounds": [
+        476.83,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-20",
+      "elementType": "line",
+      "bounds": [
+        495.76,
+        579.24,
+        0.5,
+        10.4
+      ],
+      "viewBox": [
+        0.5,
+        10.4
+      ],
+      "points": "0.0,0.0 0.0,10.4",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-21",
+      "elementType": "line",
+      "bounds": [
+        514.69,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-22",
+      "elementType": "line",
+      "bounds": [
+        533.62,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-23",
+      "elementType": "line",
+      "bounds": [
+        552.54,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-tick-24",
+      "elementType": "line",
+      "bounds": [
+        571.47,
+        579.24,
+        0.5,
+        5.2
+      ],
+      "viewBox": [
+        0.5,
+        5.2
+      ],
+      "points": "0.0,0.0 0.0,5.2",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 0.83,
+        "color": "#8B8E87"
+      }
+    },
+    {
+      "elementId": "cover-noise",
+      "elementType": "line",
+      "bounds": [
+        106.8,
+        526.99,
+        199.68,
+        79.19
+      ],
+      "viewBox": [
+        199.68,
+        79.19
+      ],
+      "points": "0.0,36.91 3.12,42.53 6.24,42.87 9.36,26.32 12.48,21.68 15.6,33.44 18.72,29.7 21.84,49.18 24.96,45.1 28.08,41.84 31.2,40.2 34.32,45.04 37.44,20.63 40.56,34.65 43.68,19.64 46.8,60.5 49.92,11.67 53.04,57.38 56.16,10.25 59.28,50.25 62.4,26.31 65.52,30.79 68.64,63.28 71.76,0.63 74.88,2.97 78.0,71.27 81.12,38.43 84.24,3.33 87.36,79.19 90.48,76.17 93.6,4.05 96.72,30.99 99.84,5.81 102.96,21.34 106.08,48.23 109.2,8.71 112.32,54.46 115.44,0.0 118.56,10.54 121.68,63.23 124.8,29.83 127.92,31.44 131.04,44.86 134.16,36.01 137.28,29.63 140.4,6.13 143.52,52.29 146.64,66.56 149.76,65.78 152.88,46.88 156.0,30.01 159.12,30.75 162.24,46.83 165.36,45.61 168.48,21.01 171.6,26.84 174.72,32.37 177.84,38.11 180.96,48.66 184.08,37.69 187.2,22.24 190.32,47.95 193.44,35.52 196.56,38.27 199.68,29.19",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 1.87,
+        "color": "#262A25"
+      },
+      "opacity": 0.85
+    },
+    {
+      "elementId": "cover-clear-left",
+      "elementType": "line",
+      "bounds": [
+        86.0,
+        579.24,
+        95.68,
+        0.5
+      ],
+      "viewBox": [
+        95.68,
+        0.5
+      ],
+      "points": "0.0,0.0 43.68,0.0 95.68,0.0",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 3.12,
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "cover-signal",
+      "elementType": "line",
+      "bounds": [
+        264.88,
+        492.92,
+        341.12,
+        147.68
+      ],
+      "viewBox": [
+        341.12,
+        147.68
+      ],
+      "points": "0.0,86.32 31.2,86.32 49.92,38.48 71.76,147.68 97.76,0.0 122.72,86.32 152.88,86.32 179.92,58.24 200.72,86.32 242.32,86.32 341.12,86.32",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 4.37,
+        "color": "#EF3E32"
+      }
+    },
+    {
+      "elementId": "cover-signal-point",
+      "elementType": "shape",
+      "bounds": [
+        355.36,
+        485.64,
+        14.56,
+        14.56
+      ],
+      "shapeName": "ellipse",
+      "fill": {
+        "type": "solid",
+        "color": "#EF3E32"
+      }
+    },
+    {
+      "elementId": "cover-capture",
+      "elementType": "text",
+      "bounds": [
+        275.28,
+        668.68,
+        156.0,
+        15.6
+      ],
+      "content": {
+        "text": "МОМЕНТ НАБЛЮДЕНИЯ",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#EF3E32",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.8,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-input",
+      "elementType": "text",
+      "bounds": [
+        119.28,
+        720.68,
+        83.2,
+        15.6
+      ],
+      "content": {
+        "text": "01 / ВХОД",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#555A53",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.6,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-state",
+      "elementType": "text",
+      "bounds": [
+        287.76,
+        720.68,
+        114.4,
+        15.6
+      ],
+      "content": {
+        "text": "02 / СОСТОЯНИЕ",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#555A53",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.6,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-choice",
+      "elementType": "text",
+      "bounds": [
+        467.68,
+        720.68,
+        104.0,
+        15.6
+      ],
+      "content": {
+        "text": "03 / ВЫБОР",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#555A53",
+        "bold": false,
+        "align": [
+          "right",
+          "top"
+        ],
+        "letterSpacing": 0.6,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-bottom-rule",
+      "elementType": "shape",
+      "bounds": [
+        121.36,
+        795.56,
+        449.28,
+        1.04
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#A4A69F"
+      }
+    },
+    {
+      "elementId": "cover-note",
+      "elementType": "text",
+      "bounds": [
+        121.36,
+        817.4,
+        249.6,
+        20.8
+      ],
+      "content": {
+        "text": "Внимание. Состояние. Намерение.",
+        "fontSize": 9.36,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#151714",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "cover-foot",
+      "elementType": "text",
+      "bounds": [
+        496.8,
+        819.48,
+        72.8,
+        15.6
+      ],
+      "content": {
+        "text": "HIPN / WTF",
+        "fontSize": 7.28,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#555A53",
+        "bold": false,
+        "align": [
+          "right",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "logo-main-wave",
+      "elementType": "line",
+      "bounds": [
+        740.0,
+        342.0,
+        170.0,
+        89.0
+      ],
+      "viewBox": [
+        170.0,
+        89.0
+      ],
+      "points": "0.0,47.0 43.0,47.0 59.0,47.0 73.0,0.0 89.0,89.0 105.0,24.0 119.0,47.0 170.0,47.0",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 8.0,
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-main-point",
+      "elementType": "shape",
+      "bounds": [
+        817.0,
+        377.0,
+        24.0,
+        24.0
+      ],
+      "shapeName": "ellipse",
+      "fill": {
+        "type": "solid",
+        "color": "#EF3E32"
+      }
+    },
+    {
+      "elementId": "logo-main-tick",
+      "elementType": "shape",
+      "bounds": [
+        825.0,
+        310.0,
+        8.0,
+        22.0
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#EF3E32"
+      }
+    },
+    {
+      "elementId": "wordmark",
+      "elementType": "text",
+      "bounds": [
+        970,
+        324,
+        440,
+        100
+      ],
+      "content": {
+        "text": "HIPN",
+        "fontSize": 85,
+        "fontFamily": "Manrope",
+        "color": "#151714",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 2,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "descriptor",
+      "elementType": "text",
+      "bounds": [
+        974,
+        428,
+        480,
+        30
+      ],
+      "content": {
+        "text": "ВНИМАНИЕ / СОСТОЯНИЕ / НАМЕРЕНИЕ",
+        "fontSize": 13,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 1.0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "logo-rule",
+      "elementType": "shape",
+      "bounds": [
+        730,
+        503,
+        770,
+        1
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#646A62"
+      },
+      "opacity": 0.45
+    },
+    {
+      "elementId": "principle-label",
+      "elementType": "text",
+      "bounds": [
+        730,
+        537,
+        170,
+        20
+      ],
+      "content": {
+        "text": "СМЫСЛ ЗНАКА",
+        "fontSize": 11,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#EF3E32",
+        "bold": true,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 1,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "principle",
+      "elementType": "text",
+      "bounds": [
+        730,
+        575,
+        420,
+        72
+      ],
+      "content": {
+        "text": "Импульс проходит через шум.\nКрасная точка фиксирует момент выбора.",
+        "fontSize": 19,
+        "fontFamily": "Manrope",
+        "color": "#151714",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.35,
+        "wrap": true
+      }
+    },
+    {
+      "elementId": "small-label",
+      "elementType": "text",
+      "bounds": [
+        1230,
+        537,
+        250,
+        20
+      ],
+      "content": {
+        "text": "ЗНАК / МАЛЫЙ РАЗМЕР",
+        "fontSize": 11,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.8,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "logo-76-wave",
+      "elementType": "line",
+      "bounds": [
+        1237.11,
+        606.27,
+        71.78,
+        37.58
+      ],
+      "viewBox": [
+        71.78,
+        37.58
+      ],
+      "points": "0.0,19.84 18.16,19.84 24.91,19.84 30.82,0.0 37.58,37.58 44.33,10.13 50.24,19.84 71.78,19.84",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 3.38,
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-76-point",
+      "elementType": "shape",
+      "bounds": [
+        1269.62,
+        621.04,
+        10.13,
+        10.13
+      ],
+      "shapeName": "ellipse",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-76-tick",
+      "elementType": "shape",
+      "bounds": [
+        1273.0,
+        592.76,
+        3.38,
+        9.29
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-44-wave",
+      "elementType": "line",
+      "bounds": [
+        1351.22,
+        613.73,
+        41.56,
+        21.76
+      ],
+      "viewBox": [
+        41.56,
+        21.76
+      ],
+      "points": "0.0,11.49 10.51,11.49 14.42,11.49 17.84,0.0 21.76,21.76 25.67,5.87 29.09,11.49 41.56,11.49",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 1.96,
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-44-point",
+      "elementType": "shape",
+      "bounds": [
+        1370.04,
+        622.29,
+        5.87,
+        5.87
+      ],
+      "shapeName": "ellipse",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-44-tick",
+      "elementType": "shape",
+      "bounds": [
+        1372.0,
+        605.91,
+        1.96,
+        5.38
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-28-wave",
+      "elementType": "line",
+      "bounds": [
+        1436.78,
+        618.47,
+        26.44,
+        13.84
+      ],
+      "viewBox": [
+        26.44,
+        13.84
+      ],
+      "points": "0.0,7.31 6.69,7.31 9.18,7.31 11.36,0.0 13.84,13.84 16.33,3.73 18.51,7.31 26.44,7.31",
+      "curve": "sharp",
+      "border": {
+        "style": "solid",
+        "width": 1.24,
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-28-point",
+      "elementType": "shape",
+      "bounds": [
+        1448.76,
+        623.91,
+        3.73,
+        3.73
+      ],
+      "shapeName": "ellipse",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "logo-28-tick",
+      "elementType": "shape",
+      "bounds": [
+        1450.0,
+        613.49,
+        1.24,
+        3.42
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "sizes",
+      "elementType": "text",
+      "bounds": [
+        1235,
+        682,
+        230,
+        18
+      ],
+      "content": {
+        "text": "76 px        44 px      28 px",
+        "fontSize": 9,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "bottom-rule",
+      "elementType": "shape",
+      "bounds": [
+        730,
+        749,
+        770,
+        1
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#646A62"
+      },
+      "opacity": 0.45
+    },
+    {
+      "elementId": "palette-label",
+      "elementType": "text",
+      "bounds": [
+        730,
+        787,
+        200,
+        20
+      ],
+      "content": {
+        "text": "ОСНОВНАЯ ПАЛИТРА",
+        "fontSize": 11,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.8,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "usage",
+      "elementType": "text",
+      "bounds": [
+        730,
+        902,
+        750,
+        24
+      ],
+      "content": {
+        "text": "Основной знак остаётся одноцветным. Акцент работает только в прикладной графике.",
+        "fontSize": 12,
+        "fontFamily": "Manrope",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "page-num",
+      "elementType": "text",
+      "bounds": [
+        1450,
+        944,
+        50,
+        20
+      ],
+      "content": {
+        "text": "02",
+        "fontSize": 11,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#646A62",
+        "bold": false,
+        "align": [
+          "right",
+          "top"
+        ],
+        "letterSpacing": 0,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "palette-swatch-0",
+      "elementType": "shape",
+      "bounds": [
+        730,
+        830,
+        72,
+        20
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#F1EFE8"
+      },
+      "border": {
+        "style": "solid",
+        "width": 1,
+        "color": "#7B7E7666"
+      }
+    },
+    {
+      "elementId": "palette-name-0",
+      "elementType": "text",
+      "bounds": [
+        730,
+        859,
+        100,
+        16
+      ],
+      "content": {
+        "text": "БУМАГА",
+        "fontSize": 10,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#5B6058",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "palette-swatch-1",
+      "elementType": "shape",
+      "bounds": [
+        842,
+        830,
+        72,
+        20
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#151714"
+      }
+    },
+    {
+      "elementId": "palette-name-1",
+      "elementType": "text",
+      "bounds": [
+        842,
+        859,
+        100,
+        16
+      ],
+      "content": {
+        "text": "ЧЁРНЫЙ",
+        "fontSize": 10,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#5B6058",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "palette-swatch-2",
+      "elementType": "shape",
+      "bounds": [
+        954,
+        830,
+        72,
+        20
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#EF3E32"
+      }
+    },
+    {
+      "elementId": "palette-name-2",
+      "elementType": "text",
+      "bounds": [
+        954,
+        859,
+        100,
+        16
+      ],
+      "content": {
+        "text": "КРАСНЫЙ",
+        "fontSize": 10,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#5B6058",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    },
+    {
+      "elementId": "palette-swatch-3",
+      "elementType": "shape",
+      "bounds": [
+        1066,
+        830,
+        72,
+        20
+      ],
+      "shapeName": "rect",
+      "fill": {
+        "type": "solid",
+        "color": "#3157D5"
+      }
+    },
+    {
+      "elementId": "palette-name-3",
+      "elementType": "text",
+      "bounds": [
+        1066,
+        859,
+        100,
+        16
+      ],
+      "content": {
+        "text": "СИНИЙ",
+        "fontSize": 10,
+        "fontFamily": "IBM Plex Mono",
+        "color": "#5B6058",
+        "bold": false,
+        "align": [
+          "left",
+          "top"
+        ],
+        "letterSpacing": 0.3,
+        "lineHeight": 1.0,
+        "wrap": false
+      }
+    }
+  ]
+}
