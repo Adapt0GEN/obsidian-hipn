@@ -1,8 +1,12 @@
 from pathlib import Path
 import re
+import sys
 
 vault = Path(r"C:\HIPN\HIPN_Kimi")
-draft_roots = [vault / "HIPN" / "concepts" / "core12", vault / "HIPN" / "concepts" / "key-terms"]
+if len(sys.argv) < 3:
+    raise SystemExit("Использование: python validate_new_concept_sections.py <ожидаемое_число_файлов> <папка_серии> [...]")
+expected = int(sys.argv[1])
+draft_roots = [Path(arg).resolve() for arg in sys.argv[2:]]
 stems = {p.stem.casefold() for p in vault.rglob("*.md") if "HIPN\\concepts\\" not in str(p)}
 files = sorted(p for root in draft_roots for p in root.rglob("*.md"))
 missing = []
@@ -30,4 +34,4 @@ for item in section_errors:
     print("РАЗДЕЛ:", item)
 for path, target in missing:
     print("ССЫЛКА:", path, "->", target)
-raise SystemExit(1 if section_errors or missing or len(files) != 23 else 0)
+raise SystemExit(1 if section_errors or missing or len(files) != expected else 0)
