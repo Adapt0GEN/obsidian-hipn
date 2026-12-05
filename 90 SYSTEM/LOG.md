@@ -165,3 +165,5 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-05 | Tome 3: chapters 12-14 (act 4) drafted - Tome 3 complete (14/14) - TRILOGY COMPLETE (39 chapters)
 2026-12-05 | INDEX: full trilogy chapter index added (39 chapters)
 2026-12-05 | Stage D: pitch packet created (one-pager, sponsor letter, demo pack); Stage E: roadmap created
+2026-12-05 | Tome 1 editorial pass: 12 chapters reviewed, 9 fixes (dangling callbacks, chapter refs, broken links, E2 practice mismatch)
+2026-12-05 | Tome 2 editorial pass: 13 chapters reviewed, 4 fixes (experiment refs removed from ch3/5/9/13 practices), plan updated
