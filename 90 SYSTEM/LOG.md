@@ -174,3 +174,5 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-05 | Knowledge deepening block 3, series 1: core-12 + 11 key terms received "V trilogii" and "Chem ne yavlyaetsya" sections; 87 new chapter links validated; emotional routing clarified for intra-node vs inter-node levels
 
 2026-12-05 | Knowledge deepening block 3, series 2: 11 network-dynamics notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 45 links validated; clarified signal/wave, transfer/relay, attenuation/exhaustion boundaries
+
+2026-12-05 | Knowledge deepening block 3, series 3: 13 node/network mechanism notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 65 links validated; clarified overload/exhaustion, relay/copying, synchronization/synchronicity, crystallization/rigidity boundaries
