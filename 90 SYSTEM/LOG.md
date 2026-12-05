@@ -164,3 +164,4 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-05 | Tome 3: chapters 8-11 (act 3, experiments E4-E7) drafted
 2026-12-05 | Tome 3: chapters 12-14 (act 4) drafted - Tome 3 complete (14/14) - TRILOGY COMPLETE (39 chapters)
 2026-12-05 | INDEX: full trilogy chapter index added (39 chapters)
+2026-12-05 | Stage D: pitch packet created (one-pager, sponsor letter, demo pack); Stage E: roadmap created
