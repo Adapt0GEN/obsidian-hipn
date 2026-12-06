@@ -176,3 +176,11 @@ LOG нужен для того, чтобы видеть историю разв�
 2026-12-05 | Knowledge deepening block 3, series 2: 11 network-dynamics notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 45 links validated; clarified signal/wave, transfer/relay, attenuation/exhaustion boundaries
 
 2026-12-05 | Knowledge deepening block 3, series 3: 13 node/network mechanism notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 65 links validated; clarified overload/exhaustion, relay/copying, synchronization/synchronicity, crystallization/rigidity boundaries
+
+2026-12-06 | Knowledge deepening block 3, series 4: 18 distortion notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 99 links validated; completed distortion contour and clarified signal/noise, emotional/informational contagion, dependence/hyperstimulation boundaries
+
+2026-12-06 | Knowledge deepening block 3, series 5: 5 foundational notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 27 links validated; clarified pattern/repetition, information/signal, consciousness/awareness, network/physical-field boundaries
+
+2026-12-06 | Knowledge deepening block 3, series 6: 11 mind-process notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 60 links validated; clarified attention/focus, thinking/interpretation, emotion/state, intuition/false-signal, empathy/contagion boundaries
+
+2026-12-06 | Knowledge deepening block 3, series 7: final 7 state/practice notes received "V trilogii" and "Chem ne yavlyaetsya" sections; 38 links validated; concept dictionary coverage completed at 87/87; practices framed as observation tools without medical or guaranteed-result claims

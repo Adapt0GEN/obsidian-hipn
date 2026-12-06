@@ -15,7 +15,9 @@ link_count = 0
 
 for path in files:
     text = path.read_text(encoding="utf-8")
-    if text.count("## В трилогии") != 1 or text.count("## Чем не является") != 1:
+    trilogy_sections = len(re.findall(r"(?m)^## В трилогии\s*$", text))
+    distinction_sections = len(re.findall(r"(?m)^## Чем не является\s*$", text))
+    if trilogy_sections != 1 or distinction_sections != 1:
         section_errors.append(str(path.relative_to(vault)))
     marker = text.find("## В трилогии")
     if marker < 0:
