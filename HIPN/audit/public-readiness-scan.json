@@ -1,0 +1,4484 @@
+{
+  "total_active_files": 160,
+  "total_active_words": 92292,
+  "summary": {
+    "HIPN_LAYER_MAP.md": {
+      "files": 1,
+      "words": 345,
+      "median_words": 345,
+      "under_300_words": [],
+      "under_600_words": [
+        "HIPN_LAYER_MAP.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Manifest.md": {
+      "files": 1,
+      "words": 718,
+      "median_words": 718,
+      "under_300_words": [],
+      "under_600_words": [],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Methodology.md": {
+      "files": 1,
+      "words": 1288,
+      "median_words": 1288,
+      "under_300_words": [],
+      "under_600_words": [],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Ontology.md": {
+      "files": 1,
+      "words": 830,
+      "median_words": 830,
+      "under_300_words": [],
+      "under_600_words": [],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Taxonomy.md": {
+      "files": 1,
+      "words": 513,
+      "median_words": 513,
+      "under_300_words": [],
+      "under_600_words": [
+        "Taxonomy.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Terminology.md": {
+      "files": 1,
+      "words": 1048,
+      "median_words": 1048,
+      "under_300_words": [],
+      "under_600_words": [],
+      "todo": [
+        "Terminology.md"
+      ],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "concepts": {
+      "files": 88,
+      "words": 56033,
+      "median_words": 652,
+      "under_300_words": [
+        "concepts/distortions/Искажение.md",
+        "concepts/foundations/Сознание.md",
+        "concepts/mind/Автоматизм.md",
+        "concepts/mind/Интуиция.md",
+        "concepts/mind/Мышление.md",
+        "concepts/mind/Речь.md",
+        "concepts/mind/Субъективное восприятие.md",
+        "concepts/states-practices/Тишина.md"
+      ],
+      "under_600_words": [
+        "concepts/distortions/Автоматическое ретранслирование.md",
+        "concepts/distortions/Зацикливание.md",
+        "concepts/distortions/Иллюзия автономности.md",
+        "concepts/distortions/Инерция мышления.md",
+        "concepts/distortions/Информационная зависимость.md",
+        "concepts/distortions/Информационное заражение.md",
+        "concepts/distortions/Искажение.md",
+        "concepts/distortions/Когнитивные искажения.md",
+        "concepts/distortions/Ложный сигнал.md",
+        "concepts/distortions/Навязанное состояние.md",
+        "concepts/distortions/Подмена намерения.md",
+        "concepts/distortions/Расщепление внимания.md",
+        "concepts/distortions/Состояние толпы.md",
+        "concepts/distortions/Фоновая тревога.md",
+        "concepts/distortions/Цифровая гиперстимуляция.md",
+        "concepts/distortions/Эмоциональный шум.md",
+        "concepts/dynamics/Dynamics/Канал.md",
+        "concepts/dynamics/Dynamics/Ослабление.md",
+        "concepts/dynamics/Dynamics/Передача.md",
+        "concepts/dynamics/Dynamics/Поток.md",
+        "concepts/dynamics/Dynamics/Ритм.md",
+        "concepts/dynamics/Dynamics/Фильтрация.md",
+        "concepts/dynamics/Dynamics/Шум.md",
+        "concepts/foundations/Информация.md",
+        "concepts/foundations/Паттерн.md",
+        "concepts/foundations/Сознание.md",
+        "concepts/mechanisms/Внутренний шум.md",
+        "concepts/mind/Автоматизм.md",
+        "concepts/mind/Интуиция.md",
+        "concepts/mind/Картина мира.md",
+        "concepts/mind/Мышление.md",
+        "concepts/mind/Память.md",
+        "concepts/mind/Речь.md",
+        "concepts/mind/Субъективное восприятие.md",
+        "concepts/mind/Эмоция.md",
+        "concepts/mind/Эмпатия.md",
+        "concepts/states-practices/Страх.md",
+        "concepts/states-practices/Тишина.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "exp": {
+      "files": 9,
+      "words": 1491,
+      "median_words": 169,
+      "under_300_words": [
+        "exp/Дневник узла — форма.md",
+        "exp/Журнал результатов экспериментов.md",
+        "exp/Э1. Вход в чат — рабочая карточка.md",
+        "exp/Э2. Сутки без ретрансляции — рабочая карточка.md",
+        "exp/Э3. Десять минут тишины — рабочая карточка.md",
+        "exp/Э4. Лента под наблюдением — рабочая карточка.md",
+        "exp/Э5. Эхо в разговоре — рабочая карточка.md",
+        "exp/Э6. Источник волны — рабочая карточка.md",
+        "exp/Э7. Пауза перед отправкой — рабочая карточка.md"
+      ],
+      "under_600_words": [
+        "exp/Дневник узла — форма.md",
+        "exp/Журнал результатов экспериментов.md",
+        "exp/Э1. Вход в чат — рабочая карточка.md",
+        "exp/Э2. Сутки без ретрансляции — рабочая карточка.md",
+        "exp/Э3. Десять минут тишины — рабочая карточка.md",
+        "exp/Э4. Лента под наблюдением — рабочая карточка.md",
+        "exp/Э5. Эхо в разговоре — рабочая карточка.md",
+        "exp/Э6. Источник волны — рабочая карточка.md",
+        "exp/Э7. Пауза перед отправкой — рабочая карточка.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "obs": {
+      "files": 14,
+      "words": 2552,
+      "median_words": 172,
+      "under_300_words": [
+        "obs/Автоматическая тяга к телефону.md",
+        "obs/Атмосфера коллектива.md",
+        "obs/Волна повестки без источника.md",
+        "obs/Заражение злостью в комментариях.md",
+        "obs/Значимые совпадения.md",
+        "obs/Мем как упаковка состояния.md",
+        "obs/Непривычность тишины.md",
+        "obs/Огрубление мыслей после ленты.md",
+        "obs/Пересылка без проверки.md",
+        "obs/Потеря времени в ленте.md",
+        "obs/Сдвиг состояния при входе в чат.md",
+        "obs/Фоновая тревога после новости.md",
+        "obs/Чужая мысль как своя.md"
+      ],
+      "under_600_words": [
+        "obs/OBSERVATIONS.md",
+        "obs/Автоматическая тяга к телефону.md",
+        "obs/Атмосфера коллектива.md",
+        "obs/Волна повестки без источника.md",
+        "obs/Заражение злостью в комментариях.md",
+        "obs/Значимые совпадения.md",
+        "obs/Мем как упаковка состояния.md",
+        "obs/Непривычность тишины.md",
+        "obs/Огрубление мыслей после ленты.md",
+        "obs/Пересылка без проверки.md",
+        "obs/Потеря времени в ленте.md",
+        "obs/Сдвиг состояния при входе в чат.md",
+        "obs/Фоновая тревога после новости.md",
+        "obs/Чужая мысль как своя.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "tom1": {
+      "files": 12,
+      "words": 7570,
+      "median_words": 621,
+      "under_300_words": [],
+      "under_600_words": [
+        "tom1/Глава 02. Ты это замечал.md",
+        "tom1/Глава 04. Внимание.md",
+        "tom1/Глава 05. Состояние.md",
+        "tom1/Глава 09. Уровни II. Эмоция и мысль.md",
+        "tom1/Глава 10. Уровни III. Группа и миф.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "tom2": {
+      "files": 13,
+      "words": 9004,
+      "median_words": 706,
+      "under_300_words": [],
+      "under_600_words": [
+        "tom2/Глава 01. Не только ты.md",
+        "tom2/Глава 03. Локальная сеть.md",
+        "tom2/Глава 06. Резонанс.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "tom3": {
+      "files": 14,
+      "words": 9321,
+      "median_words": 665,
+      "under_300_words": [],
+      "under_600_words": [],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Трилогия HIPN — синопсис Тома 1 «Узел».md": {
+      "files": 1,
+      "words": 424,
+      "median_words": 424,
+      "under_300_words": [],
+      "under_600_words": [
+        "Трилогия HIPN — синопсис Тома 1 «Узел».md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Трилогия HIPN — синопсис Тома 2 «Сеть».md": {
+      "files": 1,
+      "words": 490,
+      "median_words": 490,
+      "under_300_words": [],
+      "under_600_words": [
+        "Трилогия HIPN — синопсис Тома 2 «Сеть».md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Трилогия HIPN — синопсис Тома 3 «Практика».md": {
+      "files": 1,
+      "words": 406,
+      "median_words": 406,
+      "under_300_words": [],
+      "under_600_words": [
+        "Трилогия HIPN — синопсис Тома 3 «Практика».md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    },
+    "Трилогия HIPN.md": {
+      "files": 1,
+      "words": 259,
+      "median_words": 259,
+      "under_300_words": [
+        "Трилогия HIPN.md"
+      ],
+      "under_600_words": [
+        "Трилогия HIPN.md"
+      ],
+      "todo": [],
+      "web_links": 0,
+      "iso_dates": 0
+    }
+  },
+  "concept_section_coverage": {
+    "definition": {
+      "present": 82,
+      "missing": [
+        "concepts/key-terms/Core/HIPN.md",
+        "concepts/states-practices/Возврат внимания.md",
+        "concepts/states-practices/Информационный детокс.md",
+        "concepts/states-practices/Практика наблюдения.md",
+        "concepts/states-practices/Практика тишины.md",
+        "concepts/states-practices/Стабилизация состояния.md"
+      ]
+    },
+    "status": {
+      "present": 17,
+      "missing": [
+        "concepts/core12/Core/Механичность.md",
+        "concepts/core12/Core/Состояние.md",
+        "concepts/core12/Core/Узел.md",
+        "concepts/core12/Mechanisms/Захват внимания.md",
+        "concepts/core12/Mechanisms/Эмоциональная маршрутизация.md",
+        "concepts/core12/Mind/Внимание.md",
+        "concepts/core12/Mind/Внутренний центр.md",
+        "concepts/core12/Mind/Намерение.md",
+        "concepts/core12/Network/Волна.md",
+        "concepts/core12/Network/Локальная сеть.md",
+        "concepts/core12/Network/Резонанс.md",
+        "concepts/core12/Network/Синхронность.md",
+        "concepts/distortions/Автоматическое ретранслирование.md",
+        "concepts/distortions/Зацикливание.md",
+        "concepts/distortions/Иллюзия автономности.md",
+        "concepts/distortions/Инерция мышления.md",
+        "concepts/distortions/Информационная зависимость.md",
+        "concepts/distortions/Ложный сигнал.md",
+        "concepts/distortions/Навязанное состояние.md",
+        "concepts/distortions/Подмена намерения.md",
+        "concepts/distortions/Потеря внутреннего центра.md",
+        "concepts/distortions/Расщепление внимания.md",
+        "concepts/distortions/Состояние толпы.md",
+        "concepts/distortions/Фоновая тревога.md",
+        "concepts/distortions/Цифровая гиперстимуляция.md",
+        "concepts/distortions/Эмоциональный шум.md",
+        "concepts/distortions/Эхо-среда.md",
+        "concepts/dynamics/Dynamics/Канал.md",
+        "concepts/dynamics/Dynamics/Маршрутизация.md",
+        "concepts/dynamics/Dynamics/Ослабление.md",
+        "concepts/dynamics/Dynamics/Передача.md",
+        "concepts/dynamics/Dynamics/Поток.md",
+        "concepts/dynamics/Dynamics/Ритм.md",
+        "concepts/dynamics/Dynamics/Сигнал.md",
+        "concepts/dynamics/Dynamics/Усиление.md",
+        "concepts/dynamics/Dynamics/Фильтрация.md",
+        "concepts/dynamics/Dynamics/Шум.md",
+        "concepts/dynamics/Network/Ретрансляция.md",
+        "concepts/foundations/Роль тела.md",
+        "concepts/foundations/Сеть.md",
+        "concepts/key-terms/Core/HIPN.md",
+        "concepts/key-terms/Core/Осознанность.md",
+        "concepts/key-terms/Environment/Алгоритмическое усиление.md",
+        "concepts/key-terms/Environment/Информационная среда.md",
+        "concepts/key-terms/Environment/Информационная эпидемия.md",
+        "concepts/key-terms/Environment/Мем.md",
+        "concepts/key-terms/Mind/Кристаллизация.md",
+        "concepts/key-terms/Mind/Самонаблюдение.md",
+        "concepts/key-terms/Network/Коллективное состояние.md",
+        "concepts/key-terms/Network/Эмоциональное заражение.md",
+        "concepts/key-terms/Patterns/VPN-взаимодействие.md",
+        "concepts/mechanisms/Внутренний шум.md",
+        "concepts/mechanisms/Закрепление паттерна.md",
+        "concepts/mechanisms/Информационное истощение.md",
+        "concepts/mechanisms/Информационный резонанс.md",
+        "concepts/mechanisms/Кристаллизация личности.md",
+        "concepts/mechanisms/Перегрузка канала.md",
+        "concepts/mechanisms/Подавление сигнала.md",
+        "concepts/mechanisms/Распад фокуса.md",
+        "concepts/mechanisms/Ретрансляция состояния.md",
+        "concepts/mechanisms/Сборка коллективного состояния.md",
+        "concepts/mechanisms/Синхронизация состояний.md",
+        "concepts/mechanisms/Формирование узла.md",
+        "concepts/mechanisms/Цикл усиления.md",
+        "concepts/mind/Интерпретация.md",
+        "concepts/mind/Фокус.md",
+        "concepts/states-practices/Возврат внимания.md",
+        "concepts/states-practices/Информационный детокс.md",
+        "concepts/states-practices/Практика наблюдения.md",
+        "concepts/states-practices/Практика тишины.md",
+        "concepts/states-practices/Стабилизация состояния.md"
+      ]
+    },
+    "trilogy": {
+      "present": 88,
+      "missing": []
+    },
+    "distinction": {
+      "present": 88,
+      "missing": []
+    },
+    "mistakes": {
+      "present": 17,
+      "missing": [
+        "concepts/core12/Core/Механичность.md",
+        "concepts/core12/Core/Состояние.md",
+        "concepts/core12/Core/Узел.md",
+        "concepts/core12/Mechanisms/Захват внимания.md",
+        "concepts/core12/Mechanisms/Эмоциональная маршрутизация.md",
+        "concepts/core12/Mind/Внимание.md",
+        "concepts/core12/Mind/Внутренний центр.md",
+        "concepts/core12/Mind/Намерение.md",
+        "concepts/core12/Network/Волна.md",
+        "concepts/core12/Network/Локальная сеть.md",
+        "concepts/core12/Network/Резонанс.md",
+        "concepts/core12/Network/Синхронность.md",
+        "concepts/distortions/Автоматическое ретранслирование.md",
+        "concepts/distortions/Зацикливание.md",
+        "concepts/distortions/Иллюзия автономности.md",
+        "concepts/distortions/Инерция мышления.md",
+        "concepts/distortions/Информационная зависимость.md",
+        "concepts/distortions/Ложный сигнал.md",
+        "concepts/distortions/Навязанное состояние.md",
+        "concepts/distortions/Подмена намерения.md",
+        "concepts/distortions/Потеря внутреннего центра.md",
+        "concepts/distortions/Расщепление внимания.md",
+        "concepts/distortions/Состояние толпы.md",
+        "concepts/distortions/Фоновая тревога.md",
+        "concepts/distortions/Цифровая гиперстимуляция.md",
+        "concepts/distortions/Эмоциональный шум.md",
+        "concepts/distortions/Эхо-среда.md",
+        "concepts/dynamics/Dynamics/Канал.md",
+        "concepts/dynamics/Dynamics/Маршрутизация.md",
+        "concepts/dynamics/Dynamics/Ослабление.md",
+        "concepts/dynamics/Dynamics/Передача.md",
+        "concepts/dynamics/Dynamics/Поток.md",
+        "concepts/dynamics/Dynamics/Ритм.md",
+        "concepts/dynamics/Dynamics/Сигнал.md",
+        "concepts/dynamics/Dynamics/Усиление.md",
+        "concepts/dynamics/Dynamics/Фильтрация.md",
+        "concepts/dynamics/Dynamics/Шум.md",
+        "concepts/dynamics/Network/Ретрансляция.md",
+        "concepts/foundations/Роль тела.md",
+        "concepts/foundations/Сеть.md",
+        "concepts/key-terms/Core/HIPN.md",
+        "concepts/key-terms/Core/Осознанность.md",
+        "concepts/key-terms/Environment/Алгоритмическое усиление.md",
+        "concepts/key-terms/Environment/Информационная среда.md",
+        "concepts/key-terms/Environment/Информационная эпидемия.md",
+        "concepts/key-terms/Environment/Мем.md",
+        "concepts/key-terms/Mind/Кристаллизация.md",
+        "concepts/key-terms/Mind/Самонаблюдение.md",
+        "concepts/key-terms/Network/Коллективное состояние.md",
+        "concepts/key-terms/Network/Эмоциональное заражение.md",
+        "concepts/key-terms/Patterns/VPN-взаимодействие.md",
+        "concepts/mechanisms/Внутренний шум.md",
+        "concepts/mechanisms/Закрепление паттерна.md",
+        "concepts/mechanisms/Информационное истощение.md",
+        "concepts/mechanisms/Информационный резонанс.md",
+        "concepts/mechanisms/Кристаллизация личности.md",
+        "concepts/mechanisms/Перегрузка канала.md",
+        "concepts/mechanisms/Подавление сигнала.md",
+        "concepts/mechanisms/Распад фокуса.md",
+        "concepts/mechanisms/Ретрансляция состояния.md",
+        "concepts/mechanisms/Сборка коллективного состояния.md",
+        "concepts/mechanisms/Синхронизация состояний.md",
+        "concepts/mechanisms/Формирование узла.md",
+        "concepts/mechanisms/Цикл усиления.md",
+        "concepts/mind/Интерпретация.md",
+        "concepts/mind/Фокус.md",
+        "concepts/states-practices/Возврат внимания.md",
+        "concepts/states-practices/Информационный детокс.md",
+        "concepts/states-practices/Практика наблюдения.md",
+        "concepts/states-practices/Практика тишины.md",
+        "concepts/states-practices/Стабилизация состояния.md"
+      ]
+    }
+  },
+  "duplicate_stems": {},
+  "shortest_concepts": [
+    {
+      "path": "concepts/mind/Речь.md",
+      "words": 248,
+      "lines": 37
+    },
+    {
+      "path": "concepts/mind/Автоматизм.md",
+      "words": 249,
+      "lines": 40
+    },
+    {
+      "path": "concepts/distortions/Искажение.md",
+      "words": 269,
+      "lines": 37
+    },
+    {
+      "path": "concepts/foundations/Сознание.md",
+      "words": 269,
+      "lines": 36
+    },
+    {
+      "path": "concepts/mind/Интуиция.md",
+      "words": 291,
+      "lines": 36
+    },
+    {
+      "path": "concepts/states-practices/Тишина.md",
+      "words": 295,
+      "lines": 42
+    },
+    {
+      "path": "concepts/mind/Субъективное восприятие.md",
+      "words": 296,
+      "lines": 36
+    },
+    {
+      "path": "concepts/mind/Мышление.md",
+      "words": 297,
+      "lines": 37
+    },
+    {
+      "path": "concepts/mind/Картина мира.md",
+      "words": 302,
+      "lines": 37
+    },
+    {
+      "path": "concepts/mind/Эмоция.md",
+      "words": 305,
+      "lines": 37
+    },
+    {
+      "path": "concepts/distortions/Когнитивные искажения.md",
+      "words": 309,
+      "lines": 41
+    },
+    {
+      "path": "concepts/mind/Эмпатия.md",
+      "words": 312,
+      "lines": 37
+    },
+    {
+      "path": "concepts/foundations/Паттерн.md",
+      "words": 319,
+      "lines": 66
+    },
+    {
+      "path": "concepts/states-practices/Страх.md",
+      "words": 320,
+      "lines": 38
+    },
+    {
+      "path": "concepts/foundations/Информация.md",
+      "words": 322,
+      "lines": 38
+    },
+    {
+      "path": "concepts/distortions/Информационное заражение.md",
+      "words": 328,
+      "lines": 43
+    },
+    {
+      "path": "concepts/mind/Память.md",
+      "words": 366,
+      "lines": 69
+    },
+    {
+      "path": "concepts/distortions/Автоматическое ретранслирование.md",
+      "words": 487,
+      "lines": 134
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Ослабление.md",
+      "words": 493,
+      "lines": 206
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Канал.md",
+      "words": 506,
+      "lines": 219
+    }
+  ],
+  "shortest_chapters": [
+    {
+      "path": "tom1/Глава 05. Состояние.md",
+      "words": 537,
+      "lines": 35
+    },
+    {
+      "path": "tom1/Глава 04. Внимание.md",
+      "words": 556,
+      "lines": 37
+    },
+    {
+      "path": "tom1/Глава 09. Уровни II. Эмоция и мысль.md",
+      "words": 564,
+      "lines": 39
+    },
+    {
+      "path": "tom1/Глава 10. Уровни III. Группа и миф.md",
+      "words": 572,
+      "lines": 37
+    },
+    {
+      "path": "tom2/Глава 06. Резонанс.md",
+      "words": 577,
+      "lines": 43
+    },
+    {
+      "path": "tom1/Глава 02. Ты это замечал.md",
+      "words": 582,
+      "lines": 70
+    },
+    {
+      "path": "tom2/Глава 03. Локальная сеть.md",
+      "words": 582,
+      "lines": 37
+    },
+    {
+      "path": "tom2/Глава 01. Не только ты.md",
+      "words": 590,
+      "lines": 29
+    },
+    {
+      "path": "tom1/Глава 03. Узел.md",
+      "words": 608,
+      "lines": 43
+    },
+    {
+      "path": "tom3/Глава 05. Э1. Вход в чат.md",
+      "words": 610,
+      "lines": 62
+    },
+    {
+      "path": "tom2/Глава 02. Канал.md",
+      "words": 613,
+      "lines": 41
+    },
+    {
+      "path": "tom3/Глава 08. Э4. Лента под наблюдением.md",
+      "words": 613,
+      "lines": 65
+    },
+    {
+      "path": "tom3/Глава 09. Э5. Эхо в разговоре.md",
+      "words": 618,
+      "lines": 65
+    },
+    {
+      "path": "tom1/Глава 11. Уровень 7. Приложение, ради которого стек.md",
+      "words": 621,
+      "lines": 46
+    },
+    {
+      "path": "tom3/Глава 13. Как практика ломается.md",
+      "words": 628,
+      "lines": 50
+    }
+  ],
+  "records": [
+    {
+      "path": "concepts/core12/Core/Механичность.md",
+      "chars": 6206,
+      "lines": 140,
+      "words": 770,
+      "headings": 18,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Core/Состояние.md",
+      "chars": 6612,
+      "lines": 282,
+      "words": 751,
+      "headings": 16,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Core/Узел.md",
+      "chars": 8072,
+      "lines": 444,
+      "words": 831,
+      "headings": 39,
+      "wiki_links": 38,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Mechanisms/Захват внимания.md",
+      "chars": 6037,
+      "lines": 222,
+      "words": 627,
+      "headings": 17,
+      "wiki_links": 34,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Mechanisms/Эмоциональная маршрутизация.md",
+      "chars": 7686,
+      "lines": 267,
+      "words": 814,
+      "headings": 22,
+      "wiki_links": 31,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 0,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Mind/Внимание.md",
+      "chars": 8116,
+      "lines": 317,
+      "words": 895,
+      "headings": 19,
+      "wiki_links": 31,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Mind/Внутренний центр.md",
+      "chars": 8061,
+      "lines": 397,
+      "words": 821,
+      "headings": 38,
+      "wiki_links": 40,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Mind/Намерение.md",
+      "chars": 7790,
+      "lines": 418,
+      "words": 796,
+      "headings": 41,
+      "wiki_links": 39,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Network/Волна.md",
+      "chars": 6729,
+      "lines": 358,
+      "words": 661,
+      "headings": 28,
+      "wiki_links": 40,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Network/Локальная сеть.md",
+      "chars": 9286,
+      "lines": 523,
+      "words": 931,
+      "headings": 52,
+      "wiki_links": 68,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Network/Резонанс.md",
+      "chars": 8489,
+      "lines": 511,
+      "words": 823,
+      "headings": 48,
+      "wiki_links": 66,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/core12/Network/Синхронность.md",
+      "chars": 9739,
+      "lines": 492,
+      "words": 977,
+      "headings": 44,
+      "wiki_links": 71,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Автоматическое ретранслирование.md",
+      "chars": 4548,
+      "lines": 134,
+      "words": 487,
+      "headings": 12,
+      "wiki_links": 27,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Зацикливание.md",
+      "chars": 4744,
+      "lines": 156,
+      "words": 524,
+      "headings": 13,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Иллюзия автономности.md",
+      "chars": 5138,
+      "lines": 162,
+      "words": 555,
+      "headings": 13,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Инерция мышления.md",
+      "chars": 5342,
+      "lines": 163,
+      "words": 577,
+      "headings": 14,
+      "wiki_links": 24,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Информационная зависимость.md",
+      "chars": 5137,
+      "lines": 160,
+      "words": 539,
+      "headings": 13,
+      "wiki_links": 20,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Информационное заражение.md",
+      "chars": 3000,
+      "lines": 43,
+      "words": 328,
+      "headings": 10,
+      "wiki_links": 19,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/distortions/Искажение.md",
+      "chars": 2325,
+      "lines": 37,
+      "words": 269,
+      "headings": 9,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/distortions/Когнитивные искажения.md",
+      "chars": 2666,
+      "lines": 41,
+      "words": 309,
+      "headings": 10,
+      "wiki_links": 13,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/distortions/Ложный сигнал.md",
+      "chars": 5547,
+      "lines": 178,
+      "words": 575,
+      "headings": 14,
+      "wiki_links": 22,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Навязанное состояние.md",
+      "chars": 5650,
+      "lines": 184,
+      "words": 590,
+      "headings": 14,
+      "wiki_links": 26,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Подмена намерения.md",
+      "chars": 5672,
+      "lines": 185,
+      "words": 596,
+      "headings": 14,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Потеря внутреннего центра.md",
+      "chars": 5635,
+      "lines": 185,
+      "words": 609,
+      "headings": 14,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Расщепление внимания.md",
+      "chars": 5597,
+      "lines": 179,
+      "words": 571,
+      "headings": 14,
+      "wiki_links": 22,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Состояние толпы.md",
+      "chars": 5673,
+      "lines": 173,
+      "words": 588,
+      "headings": 14,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Фоновая тревога.md",
+      "chars": 5344,
+      "lines": 178,
+      "words": 587,
+      "headings": 14,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Цифровая гиперстимуляция.md",
+      "chars": 5810,
+      "lines": 189,
+      "words": 593,
+      "headings": 15,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Эмоциональный шум.md",
+      "chars": 5633,
+      "lines": 179,
+      "words": 582,
+      "headings": 14,
+      "wiki_links": 28,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/distortions/Эхо-среда.md",
+      "chars": 6123,
+      "lines": 187,
+      "words": 652,
+      "headings": 15,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Канал.md",
+      "chars": 4692,
+      "lines": 219,
+      "words": 506,
+      "headings": 19,
+      "wiki_links": 28,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Маршрутизация.md",
+      "chars": 6196,
+      "lines": 152,
+      "words": 707,
+      "headings": 22,
+      "wiki_links": 30,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 2,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Ослабление.md",
+      "chars": 4737,
+      "lines": 206,
+      "words": 493,
+      "headings": 19,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Передача.md",
+      "chars": 4959,
+      "lines": 248,
+      "words": 519,
+      "headings": 21,
+      "wiki_links": 33,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Поток.md",
+      "chars": 5288,
+      "lines": 245,
+      "words": 564,
+      "headings": 21,
+      "wiki_links": 30,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Ритм.md",
+      "chars": 4811,
+      "lines": 230,
+      "words": 518,
+      "headings": 17,
+      "wiki_links": 18,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Сигнал.md",
+      "chars": 6172,
+      "lines": 294,
+      "words": 675,
+      "headings": 24,
+      "wiki_links": 34,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Усиление.md",
+      "chars": 6236,
+      "lines": 246,
+      "words": 674,
+      "headings": 22,
+      "wiki_links": 32,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Фильтрация.md",
+      "chars": 5510,
+      "lines": 244,
+      "words": 597,
+      "headings": 22,
+      "wiki_links": 27,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Dynamics/Шум.md",
+      "chars": 5165,
+      "lines": 239,
+      "words": 547,
+      "headings": 20,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/dynamics/Network/Ретрансляция.md",
+      "chars": 8735,
+      "lines": 454,
+      "words": 861,
+      "headings": 42,
+      "wiki_links": 74,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/foundations/Информация.md",
+      "chars": 2677,
+      "lines": 38,
+      "words": 322,
+      "headings": 9,
+      "wiki_links": 13,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/foundations/Паттерн.md",
+      "chars": 2905,
+      "lines": 66,
+      "words": 319,
+      "headings": 10,
+      "wiki_links": 19,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/foundations/Роль тела.md",
+      "chars": 9196,
+      "lines": 442,
+      "words": 969,
+      "headings": 40,
+      "wiki_links": 59,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/foundations/Сеть.md",
+      "chars": 9678,
+      "lines": 353,
+      "words": 1090,
+      "headings": 26,
+      "wiki_links": 76,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/foundations/Сознание.md",
+      "chars": 2272,
+      "lines": 36,
+      "words": 269,
+      "headings": 9,
+      "wiki_links": 12,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/key-terms/Core/HIPN.md",
+      "chars": 6497,
+      "lines": 269,
+      "words": 678,
+      "headings": 29,
+      "wiki_links": 42,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 0,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Core/Осознанность.md",
+      "chars": 5883,
+      "lines": 207,
+      "words": 697,
+      "headings": 14,
+      "wiki_links": 3,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Environment/Алгоритмическое усиление.md",
+      "chars": 8442,
+      "lines": 298,
+      "words": 907,
+      "headings": 18,
+      "wiki_links": 35,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 0,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Environment/Информационная среда.md",
+      "chars": 8914,
+      "lines": 466,
+      "words": 891,
+      "headings": 41,
+      "wiki_links": 66,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Environment/Информационная эпидемия.md",
+      "chars": 8680,
+      "lines": 469,
+      "words": 828,
+      "headings": 43,
+      "wiki_links": 67,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Environment/Мем.md",
+      "chars": 7303,
+      "lines": 310,
+      "words": 791,
+      "headings": 19,
+      "wiki_links": 20,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Mind/Кристаллизация.md",
+      "chars": 8611,
+      "lines": 437,
+      "words": 855,
+      "headings": 42,
+      "wiki_links": 38,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Mind/Самонаблюдение.md",
+      "chars": 8248,
+      "lines": 467,
+      "words": 817,
+      "headings": 46,
+      "wiki_links": 61,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Network/Коллективное состояние.md",
+      "chars": 8934,
+      "lines": 497,
+      "words": 859,
+      "headings": 46,
+      "wiki_links": 70,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Network/Эмоциональное заражение.md",
+      "chars": 9206,
+      "lines": 494,
+      "words": 891,
+      "headings": 47,
+      "wiki_links": 67,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/key-terms/Patterns/VPN-взаимодействие.md",
+      "chars": 6724,
+      "lines": 256,
+      "words": 709,
+      "headings": 17,
+      "wiki_links": 20,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Внутренний шум.md",
+      "chars": 5150,
+      "lines": 160,
+      "words": 555,
+      "headings": 14,
+      "wiki_links": 37,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Закрепление паттерна.md",
+      "chars": 5941,
+      "lines": 214,
+      "words": 605,
+      "headings": 17,
+      "wiki_links": 37,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Информационное истощение.md",
+      "chars": 6512,
+      "lines": 237,
+      "words": 642,
+      "headings": 20,
+      "wiki_links": 34,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Информационный резонанс.md",
+      "chars": 6445,
+      "lines": 243,
+      "words": 665,
+      "headings": 22,
+      "wiki_links": 28,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Кристаллизация личности.md",
+      "chars": 7523,
+      "lines": 241,
+      "words": 799,
+      "headings": 19,
+      "wiki_links": 34,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 0,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Перегрузка канала.md",
+      "chars": 6398,
+      "lines": 228,
+      "words": 638,
+      "headings": 18,
+      "wiki_links": 34,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Подавление сигнала.md",
+      "chars": 7048,
+      "lines": 241,
+      "words": 749,
+      "headings": 20,
+      "wiki_links": 32,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Распад фокуса.md",
+      "chars": 6906,
+      "lines": 245,
+      "words": 715,
+      "headings": 21,
+      "wiki_links": 32,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Ретрансляция состояния.md",
+      "chars": 6910,
+      "lines": 281,
+      "words": 705,
+      "headings": 24,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Сборка коллективного состояния.md",
+      "chars": 6591,
+      "lines": 268,
+      "words": 676,
+      "headings": 24,
+      "wiki_links": 27,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Синхронизация состояний.md",
+      "chars": 7567,
+      "lines": 286,
+      "words": 770,
+      "headings": 25,
+      "wiki_links": 26,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Формирование узла.md",
+      "chars": 6250,
+      "lines": 266,
+      "words": 651,
+      "headings": 24,
+      "wiki_links": 28,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mechanisms/Цикл усиления.md",
+      "chars": 6630,
+      "lines": 291,
+      "words": 671,
+      "headings": 24,
+      "wiki_links": 37,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mind/Автоматизм.md",
+      "chars": 2191,
+      "lines": 40,
+      "words": 249,
+      "headings": 10,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Интерпретация.md",
+      "chars": 9193,
+      "lines": 481,
+      "words": 920,
+      "headings": 45,
+      "wiki_links": 73,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mind/Интуиция.md",
+      "chars": 2426,
+      "lines": 36,
+      "words": 291,
+      "headings": 9,
+      "wiki_links": 11,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Картина мира.md",
+      "chars": 2465,
+      "lines": 37,
+      "words": 302,
+      "headings": 9,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Мышление.md",
+      "chars": 2535,
+      "lines": 37,
+      "words": 297,
+      "headings": 9,
+      "wiki_links": 16,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Память.md",
+      "chars": 3206,
+      "lines": 69,
+      "words": 366,
+      "headings": 11,
+      "wiki_links": 20,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Речь.md",
+      "chars": 2172,
+      "lines": 37,
+      "words": 248,
+      "headings": 9,
+      "wiki_links": 16,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Субъективное восприятие.md",
+      "chars": 2447,
+      "lines": 36,
+      "words": 296,
+      "headings": 9,
+      "wiki_links": 12,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Фокус.md",
+      "chars": 8934,
+      "lines": 465,
+      "words": 917,
+      "headings": 44,
+      "wiki_links": 67,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/mind/Эмоция.md",
+      "chars": 2479,
+      "lines": 37,
+      "words": 305,
+      "headings": 9,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/mind/Эмпатия.md",
+      "chars": 2742,
+      "lines": 37,
+      "words": 312,
+      "headings": 9,
+      "wiki_links": 13,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/states-practices/Возврат внимания.md",
+      "chars": 7221,
+      "lines": 208,
+      "words": 844,
+      "headings": 18,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 2,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/states-practices/Информационный детокс.md",
+      "chars": 8441,
+      "lines": 248,
+      "words": 948,
+      "headings": 20,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 3,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/states-practices/Практика наблюдения.md",
+      "chars": 7353,
+      "lines": 273,
+      "words": 838,
+      "headings": 24,
+      "wiki_links": 23,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/states-practices/Практика тишины.md",
+      "chars": 7053,
+      "lines": 185,
+      "words": 844,
+      "headings": 24,
+      "wiki_links": 21,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 4,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/states-practices/Стабилизация состояния.md",
+      "chars": 6897,
+      "lines": 168,
+      "words": 819,
+      "headings": 22,
+      "wiki_links": 25,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 3,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "concepts/states-practices/Страх.md",
+      "chars": 2628,
+      "lines": 38,
+      "words": 320,
+      "headings": 9,
+      "wiki_links": 15,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "concepts/states-practices/Тишина.md",
+      "chars": 2457,
+      "lines": 42,
+      "words": 295,
+      "headings": 10,
+      "wiki_links": 12,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": true,
+        "status": true,
+        "trilogy": true,
+        "distinction": true,
+        "mistakes": true
+      }
+    },
+    {
+      "path": "exp/Дневник узла — форма.md",
+      "chars": 1382,
+      "lines": 35,
+      "words": 185,
+      "headings": 5,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Журнал результатов экспериментов.md",
+      "chars": 1363,
+      "lines": 54,
+      "words": 135,
+      "headings": 9,
+      "wiki_links": 2,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э1. Вход в чат — рабочая карточка.md",
+      "chars": 1148,
+      "lines": 33,
+      "words": 155,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э2. Сутки без ретрансляции — рабочая карточка.md",
+      "chars": 1255,
+      "lines": 35,
+      "words": 171,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э3. Десять минут тишины — рабочая карточка.md",
+      "chars": 1093,
+      "lines": 30,
+      "words": 145,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э4. Лента под наблюдением — рабочая карточка.md",
+      "chars": 1224,
+      "lines": 30,
+      "words": 169,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э5. Эхо в разговоре — рабочая карточка.md",
+      "chars": 1394,
+      "lines": 34,
+      "words": 180,
+      "headings": 5,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э6. Источник волны — рабочая карточка.md",
+      "chars": 1516,
+      "lines": 32,
+      "words": 191,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "exp/Э7. Пауза перед отправкой — рабочая карточка.md",
+      "chars": 1218,
+      "lines": 31,
+      "words": 160,
+      "headings": 4,
+      "wiki_links": 4,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "HIPN_LAYER_MAP.md",
+      "chars": 3115,
+      "lines": 42,
+      "words": 345,
+      "headings": 9,
+      "wiki_links": 8,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Manifest.md",
+      "chars": 5536,
+      "lines": 104,
+      "words": 718,
+      "headings": 9,
+      "wiki_links": 11,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 10,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Methodology.md",
+      "chars": 11803,
+      "lines": 473,
+      "words": 1288,
+      "headings": 51,
+      "wiki_links": 24,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 3,
+        "🟡": 2,
+        "🟢": 4
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/OBSERVATIONS.md",
+      "chars": 2859,
+      "lines": 44,
+      "words": 303,
+      "headings": 5,
+      "wiki_links": 21,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 14,
+        "🔵": 16,
+        "🟡": 15,
+        "🟢": 2
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Автоматическая тяга к телефону.md",
+      "chars": 1290,
+      "lines": 25,
+      "words": 162,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Атмосфера коллектива.md",
+      "chars": 1392,
+      "lines": 25,
+      "words": 172,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Волна повестки без источника.md",
+      "chars": 1306,
+      "lines": 25,
+      "words": 161,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Заражение злостью в комментариях.md",
+      "chars": 1398,
+      "lines": 25,
+      "words": 175,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Значимые совпадения.md",
+      "chars": 1731,
+      "lines": 24,
+      "words": 217,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Мем как упаковка состояния.md",
+      "chars": 1207,
+      "lines": 25,
+      "words": 162,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Непривычность тишины.md",
+      "chars": 1323,
+      "lines": 25,
+      "words": 163,
+      "headings": 5,
+      "wiki_links": 10,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Огрубление мыслей после ленты.md",
+      "chars": 1409,
+      "lines": 25,
+      "words": 175,
+      "headings": 5,
+      "wiki_links": 10,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Пересылка без проверки.md",
+      "chars": 1379,
+      "lines": 25,
+      "words": 170,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Потеря времени в ленте.md",
+      "chars": 1401,
+      "lines": 25,
+      "words": 182,
+      "headings": 5,
+      "wiki_links": 11,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Сдвиг состояния при входе в чат.md",
+      "chars": 1359,
+      "lines": 25,
+      "words": 178,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Фоновая тревога после новости.md",
+      "chars": 1311,
+      "lines": 25,
+      "words": 165,
+      "headings": 5,
+      "wiki_links": 9,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "obs/Чужая мысль как своя.md",
+      "chars": 1380,
+      "lines": 25,
+      "words": 167,
+      "headings": 5,
+      "wiki_links": 11,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Ontology.md",
+      "chars": 7831,
+      "lines": 264,
+      "words": 830,
+      "headings": 29,
+      "wiki_links": 135,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Taxonomy.md",
+      "chars": 4621,
+      "lines": 69,
+      "words": 513,
+      "headings": 6,
+      "wiki_links": 16,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 0,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Terminology.md",
+      "chars": 9364,
+      "lines": 256,
+      "words": 1048,
+      "headings": 25,
+      "wiki_links": 41,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 0,
+        "🟡": 0,
+        "🟢": 0
+      },
+      "todo": true,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 01. Уже в сети.md",
+      "chars": 4552,
+      "lines": 47,
+      "words": 677,
+      "headings": 3,
+      "wiki_links": 5,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 3,
+        "🟡": 2,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 02. Ты это замечал.md",
+      "chars": 4012,
+      "lines": 70,
+      "words": 582,
+      "headings": 2,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 03. Узел.md",
+      "chars": 4234,
+      "lines": 43,
+      "words": 608,
+      "headings": 2,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 04. Внимание.md",
+      "chars": 4008,
+      "lines": 37,
+      "words": 556,
+      "headings": 2,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 2,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 05. Состояние.md",
+      "chars": 3958,
+      "lines": 35,
+      "words": 537,
+      "headings": 2,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 5,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 06. Механичность.md",
+      "chars": 4611,
+      "lines": 40,
+      "words": 645,
+      "headings": 2,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 07. Намерение и внутренний центр.md",
+      "chars": 4630,
+      "lines": 43,
+      "words": 634,
+      "headings": 2,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 08. Уровни I. Тело и инстинкт.md",
+      "chars": 4543,
+      "lines": 47,
+      "words": 632,
+      "headings": 5,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 09. Уровни II. Эмоция и мысль.md",
+      "chars": 4174,
+      "lines": 39,
+      "words": 564,
+      "headings": 4,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 5,
+        "🔵": 2,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 10. Уровни III. Группа и миф.md",
+      "chars": 4251,
+      "lines": 37,
+      "words": 572,
+      "headings": 4,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 11. Уровень 7. Приложение, ради которого стек.md",
+      "chars": 4515,
+      "lines": 46,
+      "words": 621,
+      "headings": 2,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom1/Глава 12. Сборка и выход в эфир.md",
+      "chars": 6694,
+      "lines": 69,
+      "words": 942,
+      "headings": 6,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 5,
+        "🔵": 3,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 01. Не только ты.md",
+      "chars": 3861,
+      "lines": 29,
+      "words": 590,
+      "headings": 2,
+      "wiki_links": 5,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 02. Канал.md",
+      "chars": 4315,
+      "lines": 41,
+      "words": 613,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 03. Локальная сеть.md",
+      "chars": 4251,
+      "lines": 37,
+      "words": 582,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 5,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 04. Эмоциональная маршрутизация.md",
+      "chars": 5836,
+      "lines": 49,
+      "words": 823,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 2,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 05. Волна.md",
+      "chars": 5863,
+      "lines": 56,
+      "words": 786,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 3,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 06. Резонанс.md",
+      "chars": 4293,
+      "lines": 43,
+      "words": 577,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 3,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 07. Синхронность.md",
+      "chars": 4866,
+      "lines": 51,
+      "words": 638,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 3,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 08. Коллективное состояние.md",
+      "chars": 5499,
+      "lines": 51,
+      "words": 744,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 5,
+        "🔵": 2,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 09. Среда.md",
+      "chars": 5212,
+      "lines": 50,
+      "words": 706,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 3,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 10. Мем.md",
+      "chars": 5391,
+      "lines": 49,
+      "words": 752,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 11. Алгоритмическое усиление.md",
+      "chars": 5603,
+      "lines": 54,
+      "words": 706,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 3,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 12. Искажения сети.md",
+      "chars": 5812,
+      "lines": 57,
+      "words": 742,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 6,
+        "🔵": 2,
+        "🟡": 4,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom2/Глава 13. Приёмник, ретранслятор, источник.md",
+      "chars": 5056,
+      "lines": 53,
+      "words": 745,
+      "headings": 5,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 01. Узел, который увидел трафик.md",
+      "chars": 4806,
+      "lines": 45,
+      "words": 695,
+      "headings": 5,
+      "wiki_links": 5,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 02. Наблюдение без самокопания.md",
+      "chars": 4859,
+      "lines": 51,
+      "words": 665,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 03. Ошибки наблюдателя.md",
+      "chars": 4937,
+      "lines": 45,
+      "words": 675,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 0,
+        "🟡": 1,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 04. Дневник узла.md",
+      "chars": 5415,
+      "lines": 76,
+      "words": 757,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 6,
+        "🟡": 6,
+        "🟢": 2
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 05. Э1. Вход в чат.md",
+      "chars": 4485,
+      "lines": 62,
+      "words": 610,
+      "headings": 7,
+      "wiki_links": 5,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 1,
+        "🔵": 4,
+        "🟡": 3,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 06. Э2. Сутки без ретрансляции.md",
+      "chars": 4570,
+      "lines": 60,
+      "words": 631,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 4,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 07. Э3. Десять минут тишины.md",
+      "chars": 4553,
+      "lines": 62,
+      "words": 638,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 08. Э4. Лента под наблюдением.md",
+      "chars": 4564,
+      "lines": 65,
+      "words": 613,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 5,
+        "🟡": 5,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 09. Э5. Эхо в разговоре.md",
+      "chars": 4739,
+      "lines": 65,
+      "words": 618,
+      "headings": 8,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 10. Э6. Источник волны.md",
+      "chars": 5106,
+      "lines": 73,
+      "words": 672,
+      "headings": 8,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 5,
+        "🔵": 6,
+        "🟡": 7,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 11. Э7. Пауза перед отправкой.md",
+      "chars": 4951,
+      "lines": 66,
+      "words": 657,
+      "headings": 8,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 2,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 12. Ловушки пути.md",
+      "chars": 5325,
+      "lines": 56,
+      "words": 712,
+      "headings": 7,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 7,
+        "🔵": 1,
+        "🟡": 3,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 13. Как практика ломается.md",
+      "chars": 4678,
+      "lines": 50,
+      "words": 628,
+      "headings": 6,
+      "wiki_links": 6,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 0,
+        "🟡": 4,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "tom3/Глава 14. Горизонт. Кристаллизация.md",
+      "chars": 5659,
+      "lines": 67,
+      "words": 750,
+      "headings": 6,
+      "wiki_links": 7,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 7,
+        "🔵": 1,
+        "🟡": 6,
+        "🟢": 0
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Трилогия HIPN — синопсис Тома 1 «Узел».md",
+      "chars": 3426,
+      "lines": 47,
+      "words": 424,
+      "headings": 8,
+      "wiki_links": 17,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Трилогия HIPN — синопсис Тома 2 «Сеть».md",
+      "chars": 3868,
+      "lines": 47,
+      "words": 490,
+      "headings": 8,
+      "wiki_links": 19,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 4,
+        "🔵": 1,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Трилогия HIPN — синопсис Тома 3 «Практика».md",
+      "chars": 3420,
+      "lines": 47,
+      "words": 406,
+      "headings": 8,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 3,
+        "🔵": 1,
+        "🟡": 2,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    },
+    {
+      "path": "Трилогия HIPN.md",
+      "chars": 2145,
+      "lines": 31,
+      "words": 259,
+      "headings": 4,
+      "wiki_links": 14,
+      "web_links": 0,
+      "iso_dates": 0,
+      "statuses": {
+        "⚪": 2,
+        "🔵": 2,
+        "🟡": 1,
+        "🟢": 1
+      },
+      "todo": false,
+      "sections": {
+        "definition": false,
+        "status": false,
+        "trilogy": false,
+        "distinction": false,
+        "mistakes": false
+      }
+    }
+  ]
+}
