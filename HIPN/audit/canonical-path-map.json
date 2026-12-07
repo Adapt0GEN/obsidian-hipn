@@ -1,0 +1,1149 @@
+{
+  "status": "proposal_only_no_files_moved",
+  "root": "C:\\HIPN\\HIPN_Kimi\\HIPN",
+  "files_total": 225,
+  "destination_collisions": [],
+  "unmapped_files": [],
+  "counts_by_destination": {
+    "00 CORE": 5,
+    "01 TOMES": 44,
+    "02 CONCEPTS": 87,
+    "03 OBSERVATIONS": 15,
+    "04 EXPERIMENTS": 9,
+    "06 DRAFTS": 37,
+    "07 META": 10,
+    "10 STRUCTURES": 1,
+    "90 SYSTEM": 17
+  },
+  "counts_by_scope": {
+    "кандидат в публичный релиз": 161,
+    "редакторский / служебный": 64
+  },
+  "mappings": [
+    {
+      "source": "Manifest.md",
+      "target": "00 CORE/Manifest.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Methodology.md",
+      "target": "00 CORE/Methodology.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Ontology.md",
+      "target": "00 CORE/Ontology.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Taxonomy.md",
+      "target": "00 CORE/Taxonomy.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Terminology.md",
+      "target": "00 CORE/Terminology.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 01. Уже в сети.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 01. Уже в сети.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 02. Ты это замечал.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 02. Ты это замечал.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 03. Узел.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 03. Узел.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 04. Внимание.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 04. Внимание.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 05. Состояние.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 05. Состояние.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 06. Механичность.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 06. Механичность.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 07. Намерение и внутренний центр.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 07. Намерение и внутренний центр.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 08. Уровни I. Тело и инстинкт.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 08. Уровни I. Тело и инстинкт.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 09. Уровни II. Эмоция и мысль.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 09. Уровни II. Эмоция и мысль.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 10. Уровни III. Группа и миф.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 10. Уровни III. Группа и миф.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 11. Уровень 7. Приложение, ради которого стек.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 11. Уровень 7. Приложение, ради которого стек.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom1/Глава 12. Сборка и выход в эфир.md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Глава 12. Сборка и выход в эфир.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Трилогия HIPN — синопсис Тома 1 «Узел».md",
+      "target": "01 TOMES/Трилогия/Том 1 — Узел/Трилогия HIPN — синопсис Тома 1 «Узел».md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 01. Не только ты.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 01. Не только ты.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 02. Канал.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 02. Канал.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 03. Локальная сеть.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 03. Локальная сеть.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 04. Эмоциональная маршрутизация.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 04. Эмоциональная маршрутизация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 05. Волна.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 05. Волна.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 06. Резонанс.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 06. Резонанс.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 07. Синхронность.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 07. Синхронность.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 08. Коллективное состояние.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 08. Коллективное состояние.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 09. Среда.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 09. Среда.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 10. Мем.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 10. Мем.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 11. Алгоритмическое усиление.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 11. Алгоритмическое усиление.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 12. Искажения сети.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 12. Искажения сети.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom2/Глава 13. Приёмник, ретранслятор, источник.md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Глава 13. Приёмник, ретранслятор, источник.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Трилогия HIPN — синопсис Тома 2 «Сеть».md",
+      "target": "01 TOMES/Трилогия/Том 2 — Сеть/Трилогия HIPN — синопсис Тома 2 «Сеть».md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 01. Узел, который увидел трафик.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 01. Узел, который увидел трафик.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 02. Наблюдение без самокопания.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 02. Наблюдение без самокопания.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 03. Ошибки наблюдателя.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 03. Ошибки наблюдателя.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 04. Дневник узла.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 04. Дневник узла.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 05. Э1. Вход в чат.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 05. Э1. Вход в чат.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 06. Э2. Сутки без ретрансляции.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 06. Э2. Сутки без ретрансляции.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 07. Э3. Десять минут тишины.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 07. Э3. Десять минут тишины.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 08. Э4. Лента под наблюдением.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 08. Э4. Лента под наблюдением.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 09. Э5. Эхо в разговоре.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 09. Э5. Эхо в разговоре.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 10. Э6. Источник волны.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 10. Э6. Источник волны.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 11. Э7. Пауза перед отправкой.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 11. Э7. Пауза перед отправкой.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 12. Ловушки пути.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 12. Ловушки пути.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 13. Как практика ломается.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 13. Как практика ломается.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "tom3/Глава 14. Горизонт. Кристаллизация.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Глава 14. Горизонт. Кристаллизация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Дневник узла.md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Дневник узла.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Трилогия HIPN — синопсис Тома 3 «Практика».md",
+      "target": "01 TOMES/Трилогия/Том 3 — Практика/Трилогия HIPN — синопсис Тома 3 «Практика».md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "Трилогия HIPN.md",
+      "target": "01 TOMES/Трилогия/Трилогия HIPN.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Core/HIPN.md",
+      "target": "02 CONCEPTS/Core/HIPN.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Core/Механичность.md",
+      "target": "02 CONCEPTS/Core/Механичность.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Core/Осознанность.md",
+      "target": "02 CONCEPTS/Core/Осознанность.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/foundations/Роль тела.md",
+      "target": "02 CONCEPTS/Core/Роль тела.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/foundations/Сеть.md",
+      "target": "02 CONCEPTS/Core/Сеть.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/foundations/Сознание.md",
+      "target": "02 CONCEPTS/Core/Сознание.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Core/Состояние.md",
+      "target": "02 CONCEPTS/Core/Состояние.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Core/Узел.md",
+      "target": "02 CONCEPTS/Core/Узел.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Автоматическое ретранслирование.md",
+      "target": "02 CONCEPTS/Distortions/Автоматическое ретранслирование.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Зацикливание.md",
+      "target": "02 CONCEPTS/Distortions/Зацикливание.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Иллюзия автономности.md",
+      "target": "02 CONCEPTS/Distortions/Иллюзия автономности.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Инерция мышления.md",
+      "target": "02 CONCEPTS/Distortions/Инерция мышления.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Информационная зависимость.md",
+      "target": "02 CONCEPTS/Distortions/Информационная зависимость.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Информационное заражение.md",
+      "target": "02 CONCEPTS/Distortions/Информационное заражение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Искажение.md",
+      "target": "02 CONCEPTS/Distortions/Искажение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Когнитивные искажения.md",
+      "target": "02 CONCEPTS/Distortions/Когнитивные искажения.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Ложный сигнал.md",
+      "target": "02 CONCEPTS/Distortions/Ложный сигнал.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Навязанное состояние.md",
+      "target": "02 CONCEPTS/Distortions/Навязанное состояние.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Подмена намерения.md",
+      "target": "02 CONCEPTS/Distortions/Подмена намерения.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Потеря внутреннего центра.md",
+      "target": "02 CONCEPTS/Distortions/Потеря внутреннего центра.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Расщепление внимания.md",
+      "target": "02 CONCEPTS/Distortions/Расщепление внимания.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Состояние толпы.md",
+      "target": "02 CONCEPTS/Distortions/Состояние толпы.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Фоновая тревога.md",
+      "target": "02 CONCEPTS/Distortions/Фоновая тревога.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Цифровая гиперстимуляция.md",
+      "target": "02 CONCEPTS/Distortions/Цифровая гиперстимуляция.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Эмоциональный шум.md",
+      "target": "02 CONCEPTS/Distortions/Эмоциональный шум.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/distortions/Эхо-среда.md",
+      "target": "02 CONCEPTS/Distortions/Эхо-среда.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/foundations/Информация.md",
+      "target": "02 CONCEPTS/Dynamics/Информация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Канал.md",
+      "target": "02 CONCEPTS/Dynamics/Канал.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Маршрутизация.md",
+      "target": "02 CONCEPTS/Dynamics/Маршрутизация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Ослабление.md",
+      "target": "02 CONCEPTS/Dynamics/Ослабление.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/foundations/Паттерн.md",
+      "target": "02 CONCEPTS/Dynamics/Паттерн.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Передача.md",
+      "target": "02 CONCEPTS/Dynamics/Передача.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Поток.md",
+      "target": "02 CONCEPTS/Dynamics/Поток.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Ритм.md",
+      "target": "02 CONCEPTS/Dynamics/Ритм.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Сигнал.md",
+      "target": "02 CONCEPTS/Dynamics/Сигнал.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Усиление.md",
+      "target": "02 CONCEPTS/Dynamics/Усиление.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Фильтрация.md",
+      "target": "02 CONCEPTS/Dynamics/Фильтрация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Dynamics/Шум.md",
+      "target": "02 CONCEPTS/Dynamics/Шум.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Environment/Алгоритмическое усиление.md",
+      "target": "02 CONCEPTS/Environment/Алгоритмическое усиление.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Environment/Информационная среда.md",
+      "target": "02 CONCEPTS/Environment/Информационная среда.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Environment/Информационная эпидемия.md",
+      "target": "02 CONCEPTS/Environment/Информационная эпидемия.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Environment/Мем.md",
+      "target": "02 CONCEPTS/Environment/Мем.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Внутренний шум.md",
+      "target": "02 CONCEPTS/Mechanisms/Внутренний шум.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Закрепление паттерна.md",
+      "target": "02 CONCEPTS/Mechanisms/Закрепление паттерна.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Mechanisms/Захват внимания.md",
+      "target": "02 CONCEPTS/Mechanisms/Захват внимания.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Информационное истощение.md",
+      "target": "02 CONCEPTS/Mechanisms/Информационное истощение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Информационный резонанс.md",
+      "target": "02 CONCEPTS/Mechanisms/Информационный резонанс.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Кристаллизация личности.md",
+      "target": "02 CONCEPTS/Mechanisms/Кристаллизация личности.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Перегрузка канала.md",
+      "target": "02 CONCEPTS/Mechanisms/Перегрузка канала.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Подавление сигнала.md",
+      "target": "02 CONCEPTS/Mechanisms/Подавление сигнала.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Распад фокуса.md",
+      "target": "02 CONCEPTS/Mechanisms/Распад фокуса.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Ретрансляция состояния.md",
+      "target": "02 CONCEPTS/Mechanisms/Ретрансляция состояния.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Сборка коллективного состояния.md",
+      "target": "02 CONCEPTS/Mechanisms/Сборка коллективного состояния.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Синхронизация состояний.md",
+      "target": "02 CONCEPTS/Mechanisms/Синхронизация состояний.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Формирование узла.md",
+      "target": "02 CONCEPTS/Mechanisms/Формирование узла.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mechanisms/Цикл усиления.md",
+      "target": "02 CONCEPTS/Mechanisms/Цикл усиления.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Mechanisms/Эмоциональная маршрутизация.md",
+      "target": "02 CONCEPTS/Mechanisms/Эмоциональная маршрутизация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Автоматизм.md",
+      "target": "02 CONCEPTS/Mind/Автоматизм.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Mind/Внимание.md",
+      "target": "02 CONCEPTS/Mind/Внимание.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Mind/Внутренний центр.md",
+      "target": "02 CONCEPTS/Mind/Внутренний центр.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Интерпретация.md",
+      "target": "02 CONCEPTS/Mind/Интерпретация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Интуиция.md",
+      "target": "02 CONCEPTS/Mind/Интуиция.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Картина мира.md",
+      "target": "02 CONCEPTS/Mind/Картина мира.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Mind/Кристаллизация.md",
+      "target": "02 CONCEPTS/Mind/Кристаллизация.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Мышление.md",
+      "target": "02 CONCEPTS/Mind/Мышление.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Mind/Намерение.md",
+      "target": "02 CONCEPTS/Mind/Намерение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Память.md",
+      "target": "02 CONCEPTS/Mind/Память.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Речь.md",
+      "target": "02 CONCEPTS/Mind/Речь.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Mind/Самонаблюдение.md",
+      "target": "02 CONCEPTS/Mind/Самонаблюдение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Субъективное восприятие.md",
+      "target": "02 CONCEPTS/Mind/Субъективное восприятие.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Фокус.md",
+      "target": "02 CONCEPTS/Mind/Фокус.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Эмоция.md",
+      "target": "02 CONCEPTS/Mind/Эмоция.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/mind/Эмпатия.md",
+      "target": "02 CONCEPTS/Mind/Эмпатия.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Network/Волна.md",
+      "target": "02 CONCEPTS/Network/Волна.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Network/Коллективное состояние.md",
+      "target": "02 CONCEPTS/Network/Коллективное состояние.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Network/Локальная сеть.md",
+      "target": "02 CONCEPTS/Network/Локальная сеть.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Network/Резонанс.md",
+      "target": "02 CONCEPTS/Network/Резонанс.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/dynamics/Network/Ретрансляция.md",
+      "target": "02 CONCEPTS/Network/Ретрансляция.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/core12/Network/Синхронность.md",
+      "target": "02 CONCEPTS/Network/Синхронность.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Network/Эмоциональное заражение.md",
+      "target": "02 CONCEPTS/Network/Эмоциональное заражение.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Возврат внимания.md",
+      "target": "02 CONCEPTS/Practices/Возврат внимания.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Информационный детокс.md",
+      "target": "02 CONCEPTS/Practices/Информационный детокс.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Практика наблюдения.md",
+      "target": "02 CONCEPTS/Practices/Практика наблюдения.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Практика тишины.md",
+      "target": "02 CONCEPTS/Practices/Практика тишины.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Стабилизация состояния.md",
+      "target": "02 CONCEPTS/Practices/Стабилизация состояния.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Страх.md",
+      "target": "02 CONCEPTS/States/Страх.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/states-practices/Тишина.md",
+      "target": "02 CONCEPTS/States/Тишина.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/OBSERVATIONS.md",
+      "target": "03 OBSERVATIONS/OBSERVATIONS.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "concepts/key-terms/Patterns/VPN-взаимодействие.md",
+      "target": "03 OBSERVATIONS/Patterns/VPN-взаимодействие.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Автоматическая тяга к телефону.md",
+      "target": "03 OBSERVATIONS/Phenomena/Автоматическая тяга к телефону.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Атмосфера коллектива.md",
+      "target": "03 OBSERVATIONS/Phenomena/Атмосфера коллектива.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Волна повестки без источника.md",
+      "target": "03 OBSERVATIONS/Phenomena/Волна повестки без источника.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Заражение злостью в комментариях.md",
+      "target": "03 OBSERVATIONS/Phenomena/Заражение злостью в комментариях.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Значимые совпадения.md",
+      "target": "03 OBSERVATIONS/Phenomena/Значимые совпадения.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Мем как упаковка состояния.md",
+      "target": "03 OBSERVATIONS/Phenomena/Мем как упаковка состояния.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Непривычность тишины.md",
+      "target": "03 OBSERVATIONS/Phenomena/Непривычность тишины.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Огрубление мыслей после ленты.md",
+      "target": "03 OBSERVATIONS/Phenomena/Огрубление мыслей после ленты.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Пересылка без проверки.md",
+      "target": "03 OBSERVATIONS/Phenomena/Пересылка без проверки.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Потеря времени в ленте.md",
+      "target": "03 OBSERVATIONS/Phenomena/Потеря времени в ленте.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Сдвиг состояния при входе в чат.md",
+      "target": "03 OBSERVATIONS/Phenomena/Сдвиг состояния при входе в чат.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Фоновая тревога после новости.md",
+      "target": "03 OBSERVATIONS/Phenomena/Фоновая тревога после новости.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "obs/Чужая мысль как своя.md",
+      "target": "03 OBSERVATIONS/Phenomena/Чужая мысль как своя.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Дневник узла — форма.md",
+      "target": "04 EXPERIMENTS/Дневник узла — форма.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Журнал результатов экспериментов.md",
+      "target": "04 EXPERIMENTS/Журнал результатов экспериментов.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э1. Вход в чат — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э1. Вход в чат — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э2. Сутки без ретрансляции — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э2. Сутки без ретрансляции — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э3. Десять минут тишины — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э3. Десять минут тишины — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э4. Лента под наблюдением — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э4. Лента под наблюдением — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э5. Эхо в разговоре — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э5. Эхо в разговоре — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э6. Источник волны — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э6. Источник волны — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "exp/Э7. Пауза перед отправкой — рабочая карточка.md",
+      "target": "04 EXPERIMENTS/Э7. Пауза перед отправкой — рабочая карточка.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Core/Сознание.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Core/Сознание.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Distortions/Искажение.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Distortions/Искажение.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Distortions/Когнитивные искажения.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Distortions/Когнитивные искажения.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Dynamics/Информация.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Dynamics/Информация.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Environment/Информационное заражение.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Environment/Информационное заражение.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Автоматизм.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Автоматизм.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Интуиция.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Интуиция.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Картина мира.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Картина мира.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Мышление.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Мышление.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Речь.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Речь.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Субъективное восприятие.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Субъективное восприятие.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Эмоция.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Эмоция.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/Mind/Эмпатия.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/Mind/Эмпатия.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/States/Страх.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/States/Страх.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/02 CONCEPTS/States/Тишина.md",
+      "target": "06 DRAFTS/stageA/02 CONCEPTS/States/Тишина.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/OSI.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/OSI.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Гурджиев.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Гурджиев.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Даосские практики.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Даосские практики.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/ДЭИР.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/ДЭИР.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Кибернетика.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Кибернетика.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Меметика.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Меметика.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Нейропсихология.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Нейропсихология.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Сетевые модели.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Сетевые модели.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Теория поля.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Теория поля.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Теория систем.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Теория систем.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Чакры.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Чакры.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/05 REFERENCES/Юнгианство.md",
+      "target": "06 DRAFTS/stageA/05 REFERENCES/Юнгианство.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/Components/Система убеждений.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/Components/Система убеждений.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Внутренний конфликт.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Внутренний конфликт.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Гиперфокус.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Гиперфокус.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Когнитивная перегрузка.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Когнитивная перегрузка.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Когнитивная тишина.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Когнитивная тишина.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ментальная усталость.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ментальная усталость.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ментальная фрагментация.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ментальная фрагментация.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Смысловая неопределённость.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Смысловая неопределённость.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ясность.md",
+      "target": "06 DRAFTS/stageA/10 STRUCTURES/Layers/Layer 3 — Cognitive/States/Ясность.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "Трилогия HIPN — план Тома 1 «Узел».md",
+      "target": "06 DRAFTS/Трилогия HIPN — план Тома 1 «Узел».md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity-previews/page-1.png",
+      "target": "07 META/design/hipn-identity-previews/page-1.png",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity-previews/page-2.png",
+      "target": "07 META/design/hipn-identity-previews/page-2.png",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity-previews/page-3.png",
+      "target": "07 META/design/hipn-identity-previews/page-3.png",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity-previews/page-4.png",
+      "target": "07 META/design/hipn-identity-previews/page-4.png",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/generate_identity.py",
+      "target": "07 META/design/hipn-identity/generate_identity.py",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/HIPN_identity.kanva.pptd",
+      "target": "07 META/design/hipn-identity/HIPN_identity.kanva.pptd",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/pages/00-overview.page",
+      "target": "07 META/design/hipn-identity/pages/00-overview.page",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/pages/01-direction-1.page",
+      "target": "07 META/design/hipn-identity/pages/01-direction-1.page",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/pages/02-direction-2.page",
+      "target": "07 META/design/hipn-identity/pages/02-direction-2.page",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "design/hipn-identity/pages/03-direction-3.page",
+      "target": "07 META/design/hipn-identity/pages/03-direction-3.page",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "HIPN_LAYER_MAP.md",
+      "target": "10 STRUCTURES/HIPN_LAYER_MAP.md",
+      "scope": "кандидат в публичный релиз"
+    },
+    {
+      "source": "audit/canonical-path-map.json",
+      "target": "90 SYSTEM/audit/canonical-path-map.json",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/canonical-structure-proposal.md",
+      "target": "90 SYSTEM/audit/canonical-structure-proposal.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/integrity-report.json",
+      "target": "90 SYSTEM/audit/integrity-report.json",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/public-readiness-scan.json",
+      "target": "90 SYSTEM/audit/public-readiness-scan.json",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/public-readiness.md",
+      "target": "90 SYSTEM/audit/public-readiness.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series1.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series1.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series2.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series2.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series3.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series3.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series4.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series4.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series5.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series5.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series6.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series6.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "system/LOG.block3-series7.md",
+      "target": "90 SYSTEM/logs/LOG.block3-series7.md",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit_hipn_integrity.py",
+      "target": "90 SYSTEM/tools/audit_hipn_integrity.py",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/build_canonical_map.py",
+      "target": "90 SYSTEM/tools/build_canonical_map.py",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "check_links.py",
+      "target": "90 SYSTEM/tools/check_links.py",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "audit/public_readiness_scan.py",
+      "target": "90 SYSTEM/tools/public_readiness_scan.py",
+      "scope": "редакторский / служебный"
+    },
+    {
+      "source": "validate_new_concept_sections.py",
+      "target": "90 SYSTEM/tools/validate_new_concept_sections.py",
+      "scope": "редакторский / служебный"
+    }
+  ]
+}
